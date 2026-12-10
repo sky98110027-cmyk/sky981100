@@ -1,0 +1,2583 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>통일이사연합의 28년 사건사고 상세 목록 (밴드 기록 기반)</title>
+<style>
+  * { box-sizing:border-box; }
+  body { font-family:'Malgun Gothic',-apple-system,sans-serif; background:#0f172a; color:#f1f5f9; margin:0; padding:16px; }
+  .wrap { max-width:960px; margin:0 auto; }
+  .header { background:linear-gradient(135deg,#1e293b,#0f172a); border:1px solid #334155; border-radius:16px; padding:20px; margin-bottom:16px; }
+  h1 { margin:0 0 8px; font-size:21px; color:#fbbf24; }
+  .notice { background:#172554; border-left:4px solid #38bdf8; padding:10px 12px; border-radius:8px; font-size:13px; color:#dbeafe; line-height:1.5; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:14px; }
+  .st { background:#0f172a; border:1px solid #334155; border-radius:10px; padding:10px; text-align:center; }
+  .st .k { font-size:11px; color:#94a3b8; }
+  .st .v { font-size:18px; font-weight:700; color:#38bdf8; margin-top:2px; }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; position:sticky; top:0; background:#0f172a; padding:10px 0; z-index:10; }
+  input, select { background:#1e293b; color:#f8fafc; border:1px solid #475569; border-radius:10px; padding:10px 12px; font-size:14px; }
+  input { flex:1; min-width:200px; }
+  .cnt-bar { font-size:13px; color:#94a3b8; margin-bottom:10px; }
+  .ev-card { background:#1e293b; border:1px solid #334155; border-radius:14px; padding:14px 16px; margin-bottom:12px; }
+  .ev-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px; }
+  .dt { font-weight:700; color:#cbd5e1; font-size:14px; margin-right:6px; }
+  .cat { display:inline-block; padding:3px 9px; border-radius:999px; font-size:12px; font-weight:700; }
+  .c-wed { background:#854d0e; color:#fef08a; }
+  .c-fun { background:#334155; color:#e2e8f0; }
+  .c-cel { background:#065f46; color:#a7f3d0; }
+  .c-med { background:#7f1d1d; color:#fecaca; }
+  .chip { display:inline-block; padding:2px 8px; border-radius:6px; font-size:11px; margin-left:4px; }
+  .chip-money { background:#064e3b; color:#6ee7b7; font-weight:700; }
+  .chip-place { background:#1e3a8a; color:#bfdbfe; }
+  .chip-merge { background:#312e81; color:#c7d2fe; }
+  .btn-link { background:#22c55e; color:#052e16; font-weight:700; font-size:12px; padding:6px 11px; border-radius:8px; text-decoration:none; white-space:nowrap; }
+  .btn-link.sub { background:#334155; color:#e2e8f0; margin-top:6px; display:inline-block; }
+  .ev-subj { font-size:16px; margin-bottom:6px; }
+  .lbl { background:#fbbf24; color:#0f172a; font-size:11px; font-weight:700; padding:2px 6px; border-radius:5px; margin-right:4px; }
+  .meta { font-size:12px; color:#94a3b8; margin-left:4px; }
+  .ev-reason { font-size:12px; color:#93c5fd; margin-bottom:8px; }
+  .ev-body { font-size:13px; color:#cbd5e1; line-height:1.55; background:#0f172a; padding:10px 12px; border-radius:8px; }
+  .ev-extra { margin-top:6px; }
+  @media (max-width:600px) { .stats { grid-template-columns:repeat(2,1fr); } h1 { font-size:18px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <h1>통일이사연합의 28년 사건사고 상세 목록</h1>
+    <div class="notice">
+      📌 <b>자료 출처 명시:</b> 본 자료는 <b>대구광역시 통일이사연합회 네이버 밴드(2013.04.09 ~ 2026.12.10 전체 4,628개 게시글)</b>에 올라온 기록만을 기반으로 정리한 자료입니다.<br>
+      ※ 같은 사안의 공지글·감사글(12일 이내)은 1건으로 병합했으며, 밴드에 게시되지 않은 오프라인 사안은 포함되지 않았습니다. 각 항목의 <b>[밴드 원글 보기]</b>를 누르면 원문을 바로 확인하실 수 있습니다.
+    </div>
+    <div class="stats">
+      <div class="st"><div class="k">전체 주요 사안</div><div class="v">86건</div></div>
+      <div class="st"><div class="k">결혼 / 혼사</div><div class="v">33건</div></div>
+      <div class="st"><div class="k">부고 / 장례</div><div class="v">28건</div></div>
+      <div class="st"><div class="k">당사자 실명 확정</div><div class="v" style="color:#34d399">46건</div></div>
+    </div>
+  </div>
+  <div class="filters">
+    <input id="q" placeholder="회원 이름, 결혼, 부고, 장소, 부의금 검색..." oninput="runF()">
+    <select id="yr" onchange="runF()"><option value="">전체 연도</option><option value='2026'>2026년</option><option value='2025'>2025년</option><option value='2024'>2024년</option><option value='2023'>2023년</option><option value='2022'>2022년</option><option value='2021'>2021년</option><option value='2020'>2020년</option><option value='2019'>2019년</option><option value='2018'>2018년</option><option value='2017'>2017년</option><option value='2016'>2016년</option><option value='2015'>2015년</option><option value='2014'>2014년</option><option value='2013'>2013년</option></select>
+    <select id="cat" onchange="runF()">
+      <option value="">전체 분류</option>
+      <option value="결혼/혼사">결혼/혼사</option>
+      <option value="부고/장례">부고/장례</option>
+      <option value="칠순/돌/개업">칠순/돌/개업</option>
+      <option value="중병/입원">중병/입원</option>
+    </select>
+    <select id="only" onchange="runF()">
+      <option value="">전체 보기</option>
+      <option value="conf">당사자 확정건만</option>
+      <option value="money">💰 부의·축의·화환·지원 언급만</option>
+    </select>
+  </div>
+  <div class="cnt-bar" id="cntBar">표시 중: 86건</div>
+  <div id="list">
+        <div class="ev-card" data-yr="2026" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2026-06-23 최휘식 박규용 부친상 최휘식 회원 부친상 장례식장  *부 고* 최휘식 회원 부친상 장례식장:남대구전문장례식장 특501호
+주소:달서구 성서공단로315
+발인:6월25일 04시
+조문:6월24일 7시">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2026-06-23</span>
+              <span class="cat c-fun">부친상</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883431" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>최휘식</b>
+            <span class="meta">· 공지작성: 박규용 · 댓글 2</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (최휘식 회원 부친) <span class='chip chip-place'>📍 최휘식 회원 부친상 장례식장</span></div>
+          <div class="ev-body">*부 고* 최휘식 회원 부친상 장례식장:남대구전문장례식장 특501호<br>주소:달서구 성서공단로315<br>발인:6월25일 04시<br>조문:6월24일 7시</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2026" data-cat="중병/입원" data-money="1" data-conf="1" data-txt="2026-05-12 이남욱 박규용 중병/입원 출혈로 인하여 대수술을 받어시고 병원 특별회비, 거출, 지급, 계좌 통일이사연합회 월려회의결 공지
+우리 연합회 회원이신 이남욱 고문께서  뇌출혈로 인하여 대수술을 받어시고 병원에 입원 치료 중에 계십니다. 의식은 있어나 사람을 알아 보지 못하는 상태이며, 회복이 지연되고 있는 안타까운 실정입니다.
+고문님의 빠른 쾌유를 진심으로 기원드리며, 우리 연합회 회칙에는 “회원이 중병일 경우 회의 의결을 거쳐 비용을 지급할 수 있다”는 규정이 있어, 어제 월례회 회의를 통해 논의한 결과 특별회비를 회원 1인당 10만원씩 거출하기로 의결하였습니다.
+회원 여러분들의 따뜻한 마음과 정성이 큰 힘이 될 것으로 생각합니다. 
+아울러 추가로 개인적인 부조를 더하시고자 하는 회원님께서는 별도  금액과함께 기명하여  전달해드리겠습니다
+특별회비는 15일까지 부탁드리며  다음주중 전달하겠습니다 계좌이체는 연합회 회비통장(카카오뱅크 3333  32  4032717박규용)으로하시면됩니다
+회원님의 건강 회복을 위해 많은 응원과 기도 부탁드립니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2026-05-12</span>
+              <span class="cat c-med">중병/입원</span>
+              <span class='chip chip-money'>💰 특별회비, 거출, 지급, 계좌</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883426" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>이남욱</b>
+            <span class="meta">· 공지작성: 박규용 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (이남욱 고문께서) <span class='chip chip-place'>📍 출혈로 인하여 대수술을 받어시고 병원</span></div>
+          <div class="ev-body">통일이사연합회 월려회의결 공지<br>우리 연합회 회원이신 이남욱 고문께서  뇌출혈로 인하여 대수술을 받어시고 병원에 입원 치료 중에 계십니다. 의식은 있어나 사람을 알아 보지 못하는 상태이며, 회복이 지연되고 있는 안타까운 실정입니다.<br>고문님의 빠른 쾌유를 진심으로 기원드리며, 우리 연합회 회칙에는 “회원이 중병일 경우 회의 의결을 거쳐 비용을 지급할 수 있다”는 규정이 있어, 어제 월례회 회의를...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2025" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2025-10-16 차원기 박규용 부고/조문 남대구전문장례식장  [부고]남대구전문장례식장
+우성식의 장인  故 차원기님께서 별세하셨기에 삼가 알려드립니다.
+우성식회원 장인상 단체조문
+10윌17일 6시30분
+남대구전문장려식장  301호">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2025-10-16</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883410" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>차원기</b>
+            <span class="meta">· 공지작성: 박규용 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (차원기님께서) <span class='chip chip-place'>📍 남대구전문장례식장</span></div>
+          <div class="ev-body">[부고]남대구전문장례식장<br>우성식의 장인  故 차원기님께서 별세하셨기에 삼가 알려드립니다.<br>우성식회원 장인상 단체조문<br>10윌17일 6시30분<br>남대구전문장려식장  301호</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2025" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2025-04-27 박해일 신강우 자녀/가족 결혼 한결예식장  [부고]한결예식장103호
+박해일회원님 친모  故 김화자 (여 81세)
+별세하셨기에 삼가 알려드립니다.
+통일이사연합회 단체 조문 안내 
+4월28일일(월요일) 시간 6시 30분
+장례식장 입구
+입관
+2025년 04월 28일 (월) 10시 00분
+발인
+2025년 04월 29일 (화) 11시30분
+한결장례식장
+대구광역시 달서구 대명천로 15 한결장례식장(성당동)
+053-655-4444
+■모바일부고장■
+https://www.wooribugo.com/funeral/view?urlsincode=eyjpzhgioiiynde0otgilcjuz3qioiixiiwibw5fawr4ijoimtk1mtu1miisim1pzhgioiixotuxntuyin0=
+
+▶ 상주말씀 ◀
+요양 병원 내 주차장에 주차 하시고 출차 시 차단기 바 가까이 붙이시면 자동으로 열립니다.
+주차 요금 무료입니다.
+자
+박해종, 박해수, 박해일
+며느리
+이수정
+손자
+박민한, 박우민
+그 외 상주 분 정보는 부고장을 통해 확인하실 수 있습니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2025-04-27</span>
+              <span class="cat c-fun">자녀/가족 결혼</span>
+              <span class='chip chip-merge'>관련글 2건 병합</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883401" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>박해일</b>
+            <span class="meta">· 공지작성: 신강우 · 댓글 4</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;[부고]한결예식장103호
+박해일회원님 친모  故&#x27;) <span class='chip chip-place'>📍 한결예식장</span></div>
+          <div class="ev-body">[부고]한결예식장103호<br>박해일회원님 친모  故 김화자 (여 81세)<br>별세하셨기에 삼가 알려드립니다.<br>통일이사연합회 단체 조문 안내 <br>4월28일일(월요일) 시간 6시 30분<br>장례식장 입구<br>입관<br>2025년 04월 28일 (월) 10시 00분<br>발인<br>2025년 04월 29일 (화) 11시30분<br>한결장례식장<br>대구광역시 달서구 대명천로 15 한결장례식장(성당동)<br>053-655-4444<br>■모바일부고장■...</div>
+          <div class="ev-extra"><a class='btn-link sub' href='https://band.us/band/3724018/post/1268883403' target='_blank'>연관글(2025-04-30)</a></div>
+        </div>
+        <div class="ev-card" data-yr="2025" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2025-04-15 오상호 박규용 자녀/가족 결혼   5월17일 오상호회원의 자녀결혼식이 안내드립니다
+
+https://pwinvitation.com/mkmancnqkuoh">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2025-04-15</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883400" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>오상호</b>
+            <span class="meta">· 공지작성: 박규용 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (오상호회원의) </div>
+          <div class="ev-body">5월17일 오상호회원의 자녀결혼식이 안내드립니다<br><br>https://pwinvitation.com/mKMAncNQkuoH</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2024" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2024-11-04 신강우 우성식 장남/아들 결혼   신강우회원 아들님 결혼합니다
+11월9일 토요일 오후2시입니다
+많은참석바랍니다 
+https://salondeletter.com/w/kk4yak5unz">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2024-11-04</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883349" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>신강우</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (신강우회원 아들) </div>
+          <div class="ev-body">신강우회원 아들님 결혼합니다<br>11월9일 토요일 오후2시입니다<br>많은참석바랍니다 <br>https://salondeletter.com/w/kk4yak5unz</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2024" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2024-10-14 신강우 우성식 장남/아들 결혼   신강우회원 아들님 결혼합니다
+11월9일 토요일 오후2시입니다
+많은참석바랍니다 
+https://salondeletter.com/w/kk4yak5unz">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2024-10-14</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883348" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>신강우</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (신강우회원 아들) </div>
+          <div class="ev-body">신강우회원 아들님 결혼합니다<br>11월9일 토요일 오후2시입니다<br>많은참석바랍니다 <br>https://salondeletter.com/w/kk4yak5unz</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2024" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2024-03-15 최휘식 우성식 장남/아들 결혼 토요일 오전 10시 30분 중앙컨벤션  &amp;lt;최휘식회원님 아들 결혼식 안내&amp;gt;
+최병수 ♥ 박보연 결혼합니다
+3월 16일 토요일 오전 10시 30분
+중앙컨벤션센터 2층(단독홀) 
+https://mcard.fromtoday.co.kr/w/f7yhcy/?fd2">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2024-03-15</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883317" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>최휘식</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (최휘식회원님 아들) <span class='chip chip-place'>📍 토요일 오전 10시 30분 중앙컨벤션</span></div>
+          <div class="ev-body">&amp;lt;최휘식회원님 아들 결혼식 안내&amp;gt;<br>최병수 ♥ 박보연 결혼합니다<br>3월 16일 토요일 오전 10시 30분<br>중앙컨벤션센터 2층(단독홀) <br>https://mcard.fromtoday.co.kr/w/f7yhcY/?fd2</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2024" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2024-02-22 최휘식 삼성트랜스 장남/아들 결혼 토요일 오전 10시 30분 중앙컨벤션  &amp;lt;최휘식회원님 아들 결혼식 안내&amp;gt;
+최병수 ♥ 박보연 결혼합니다
+3월 16일 토요일 오전 10시 30분
+중앙컨벤션센터 2층(단독홀) 
+https://mcard.fromtoday.co.kr/w/f7yhcy/?fd2">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2024-02-22</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883313" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>최휘식</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (최휘식회원님 아들) <span class='chip chip-place'>📍 토요일 오전 10시 30분 중앙컨벤션</span></div>
+          <div class="ev-body">&amp;lt;최휘식회원님 아들 결혼식 안내&amp;gt;<br>최병수 ♥ 박보연 결혼합니다<br>3월 16일 토요일 오전 10시 30분<br>중앙컨벤션센터 2층(단독홀) <br>https://mcard.fromtoday.co.kr/w/f7yhcY/?fd2</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2023" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2023-10-22 이남욱 삼성트랜스 부고/조문 군위농협장례식장  [訃告]
+이남욱님의 빙모 故 박태한님께서
+2023년 10월 22일 별세하셨기에 삼가 알려드립니다.
+빈소 : 군위농협장례식장 특실
+부고확인 ▼
+http://choomobugo.com/999901?seq=5340009
+
+직접 연락 드려야 하나 황망중이라 모바일 부고장으로 부고를 알려 드림을 헤아려 주시기 바랍니다.
+아 들 : 손상락, 손명락
+며느리 : , 설용순
+딸 : 손복순, 손순연, 손은선
+사 위 : 백인학, 이남욱, 김종필
+손 자 : 손동진, 손현동
+손부 : , 김은애
+손 녀 : 손유진, 손현진, 손수현
+손서 : 이주형, 서주원
+외손자 : 백재하, 이석민, 김지수
+외손녀 : 백은정, 이혜경, 류재미, 류재영, 류재인, 이혜란
+배상">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2023-10-22</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883289" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>이남욱</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 8</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (이남욱님의) <span class='chip chip-place'>📍 군위농협장례식장</span></div>
+          <div class="ev-body">[訃告]<br>이남욱님의 빙모 故 박태한님께서<br>2023년 10월 22일 별세하셨기에 삼가 알려드립니다.<br>빈소 : 군위농협장례식장 특실<br>부고확인 ▼<br>http://choomobugo.com/999901?seq=5340009<br><br>직접 연락 드려야 하나 황망중이라 모바일 부고장으로 부고를 알려 드림을 헤아려 주시기 바랍니다.<br>아 들 : 손상락, 손명락<br>며느리 : , 설용순<br>딸 : 손복순, 손순연, 손은선<br>...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2023" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2023-09-11 삼성트랜스 (작성자 기준 · 원글확인) 삼성트랜스 장녀/딸 결혼   강영묵부회장님 장녀 결혼식입니다 
+https://mcard.cryucard.com/c/6iq0oscwgujfptfjzyfa">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2023-09-11</span>
+              <span class="cat c-wed">장녀/딸 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883283" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>삼성트랜스 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 4</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">강영묵부회장님 장녀 결혼식입니다 <br>https://mcard.cryucard.com/c/6iQ0oSCwGUjFPTfjZYFa</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2023" data-cat="중병/입원" data-money="0" data-conf="0" data-txt="2023-05-03 박해일 (작성자 기준 · 원글확인) 박해일 중병/입원 사무국장님 삼일병원  (알림)
+사무국장님 삼일병원에 계실염으로 오늘 입원하였습니다.
+회장님이하 부회장님 두분과 병 문안 다녀왔습니다 
+개별 면회는 힘들어 환자분이 아래로 잠시 내려왔습니다.
+참고하시고 시간되시는분은 병문안 하시길 ...담주 월요일쯤 퇴원예정 입니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2023-05-03</span>
+              <span class="cat c-med">중병/입원</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883248" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>박해일 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 박해일 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 사무국장님 삼일병원</span></div>
+          <div class="ev-body">(알림)<br>사무국장님 삼일병원에 계실염으로 오늘 입원하였습니다.<br>회장님이하 부회장님 두분과 병 문안 다녀왔습니다 <br>개별 면회는 힘들어 환자분이 아래로 잠시 내려왔습니다.<br>참고하시고 시간되시는분은 병문안 하시길 ...담주 월요일쯤 퇴원예정 입니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2023" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2023-02-18 삼성트랜스 삼성트랜스 결혼/혼사   마상희 ♥ 류이정 저희 결혼합니다
+https://feelcard.co.kr/love0219">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2023-02-18</span>
+              <span class="cat c-wed">결혼/혼사</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883221" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>삼성트랜스</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본인(1인칭) 직접 알림·감사글 </div>
+          <div class="ev-body">마상희 ♥ 류이정 저희 결혼합니다<br>https://feelcard.co.kr/love0219</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2023" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2023-02-18 류이현 우성식 결혼/혼사 19일 오후 12시 00분 aw호텔  마상희 ♥ 류이정 저희 결혼합니다
+2023년 02월 19일 
+오후 12시 00분
+aw호텔 6층 오스카홀
+류이현 직전회장님 따님 결혼합니다
+많은 참석부탁드립니다
+그리고 같이 가실분들은
+11시까지 연합회로오세요">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2023-02-18</span>
+              <span class="cat c-wed">결혼/혼사</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883220" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>류이현</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;00분
+AW호텔 6층 오스카홀
+류이현 직전회장님&#x27;) <span class='chip chip-place'>📍 19일 오후 12시 00분 AW호텔</span></div>
+          <div class="ev-body">마상희 ♥ 류이정 저희 결혼합니다<br>2023년 02월 19일 <br>오후 12시 00분<br>AW호텔 6층 오스카홀<br>류이현 직전회장님 따님 결혼합니다<br>많은 참석부탁드립니다<br>그리고 같이 가실분들은<br>11시까지 연합회로오세요</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2023" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2023-01-19 류이현 우성식 결혼/혼사   마상희 ♥ 류이정 저희 결혼합니다
+2023년 02월 19일 오후 12시 00분
+
+류이현 직전회장님 따님 결혼합니다
+많은 참석부탁드립니다">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2023-01-19</span>
+              <span class="cat c-wed">결혼/혼사</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883211" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>류이현</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 7</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;월 19일 오후 12시 00분
+
+류이현 직전회장&#x27;) </div>
+          <div class="ev-body">마상희 ♥ 류이정 저희 결혼합니다<br>2023년 02월 19일 오후 12시 00분<br><br>류이현 직전회장님 따님 결혼합니다<br>많은 참석부탁드립니다</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2022" data-cat="중병/입원" data-money="0" data-conf="1" data-txt="2022-12-09 이재호 김지태 중병/입원 병원은 신천동 바로본병원  안녕하십니까 
+회원분중에 이재호사장님 몸이 불편해 수술했다고 
+전해와서 소식을 전해드립니다.
+병원은 신천동 바로본병원 코로나문제로 병문안은
+힘들다고 합니다.
+회장단에서 월요일 찾아뵐여고  합니다
+꼭 병문안하실분은 월요일 연합회로 오후에 오시면 됩니다">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2022-12-09</span>
+              <span class="cat c-med">중병/입원</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883187" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>이재호</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 2</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;안녕하십니까 
+회원분중에 이재호사장님 몸이 불편&#x27;) <span class='chip chip-place'>📍 병원은 신천동 바로본병원</span></div>
+          <div class="ev-body">안녕하십니까 <br>회원분중에 이재호사장님 몸이 불편해 수술했다고 <br>전해와서 소식을 전해드립니다.<br>병원은 신천동 바로본병원 코로나문제로 병문안은<br>힘들다고 합니다.<br>회장단에서 월요일 찾아뵐여고  합니다<br>꼭 병문안하실분은 월요일 연합회로 오후에 오시면 됩니다</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2022" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2022-07-14 진남순 김지태 부고/조문 같이 부고를 전해 드립니다 삼일병원장례  [부고]
+故진남순님께서 별세하셨기에 아래와 같이 부고를 전해 드립니다
+삼일병원장례식장
+302호실 (3층)
+대구광역시 달서구 월배로 436 (송현동)
+
+
+■유가족 및 장례식장 위치 확인
+https://funein.com/bugo/funeral/76749905732/103857/
+
+
+황망한 마음에 일일이 연락 드리지 못함을 널리 혜량해주시길 바랍니다.
+상주
+조홍래, 조상래, 조봉래,임인순, 강귀숙, 엄미형,조이자, 조영자, 조민자,백병옥, 윤종태,조재환, 조현관, 조현민, 조석훈,조수미, 조민주,백대현, 노재석, 윤준승,노현영, 백현미, 윤혜진, 윤효진, 윤희정, 배상">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2022-07-14</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883137" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>진남순</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 21</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (진남순님께서) <span class='chip chip-place'>📍 같이 부고를 전해 드립니다 삼일병원장례</span></div>
+          <div class="ev-body">[부고]<br>故진남순님께서 별세하셨기에 아래와 같이 부고를 전해 드립니다<br>삼일병원장례식장<br>302호실 (3층)<br>대구광역시 달서구 월배로 436 (송현동)<br><br><br>■유가족 및 장례식장 위치 확인<br>https://funein.com/bugo/funeral/76749905732/103857/<br><br><br>황망한 마음에 일일이 연락 드리지 못함을 널리 혜량해주시길 바랍니다.<br>상주<br>조홍래, 조상래, 조봉래,임인순, 강귀...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2022" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2022-01-09 백순박 김지태 자녀/가족 결혼 스타디움 컨벤션웨딩  안녕하십니까 
+백순박회님 좋은일이있어  소식을 전합니다
+날짜:1월15일 12시
+장소:스타디움 컨벤션웨딩2층
+주소:대구 수성구 유니버시아드로 180 대구스타디움
+승민♥다혜 결혼식에 초대합니다
+https://dalpeng.com/am044">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2022-01-09</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              <span class='chip chip-merge'>관련글 2건 병합</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883082" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>백순박</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;안녕하십니까 
+백순박회님 좋은일이있어  소식을 &#x27;) <span class='chip chip-place'>📍 스타디움 컨벤션웨딩</span></div>
+          <div class="ev-body">안녕하십니까 <br>백순박회님 좋은일이있어  소식을 전합니다<br>날짜:1월15일 12시<br>장소:스타디움 컨벤션웨딩2층<br>주소:대구 수성구 유니버시아드로 180 대구스타디움<br>승민♥다혜 결혼식에 초대합니다<br>https://dalpeng.com/am044</div>
+          <div class="ev-extra"><a class='btn-link sub' href='https://band.us/band/3724018/post/1268883086' target='_blank'>연관글(2022-01-14)</a></div>
+        </div>
+        <div class="ev-card" data-yr="2021" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2021-12-07 백순박 김지태 자녀/가족 결혼 스타디움 컨벤션웨딩  안녕하십니까 
+백순박회님 좋은일이있어  소식을 전합니다
+날짜:1월15일 12시
+장소:스타디움 컨벤션웨딩2층
+주소:대구 수성구 유니버시아드로 180 대구스타디움
+승민♥다혜 결혼식에 초대합니다
+https://dalpeng.com/am044">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2021-12-07</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268883066" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>백순박</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 22</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;안녕하십니까 
+백순박회님 좋은일이있어  소식을 &#x27;) <span class='chip chip-place'>📍 스타디움 컨벤션웨딩</span></div>
+          <div class="ev-body">안녕하십니까 <br>백순박회님 좋은일이있어  소식을 전합니다<br>날짜:1월15일 12시<br>장소:스타디움 컨벤션웨딩2층<br>주소:대구 수성구 유니버시아드로 180 대구스타디움<br>승민♥다혜 결혼식에 초대합니다<br>https://dalpeng.com/am044</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2021" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2021-05-17 ok이사이사 ok이사이사 모친상   이번 저희 모친상에 조문해
+주시고, 따뜻한 위로와 격려를 
+보내주신 것에 대해 깊은 감사
+드립니다.
+황망한 상황에서 조문해주신 
+덕분에 잘 모시게 되었습니다.
+많은 힘과 위로가 되었고
+오래도록 잊지 않고 기억하겠습니다.
+감사합니다.
+05월 17일
+송진현 배상">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2021-05-17</span>
+              <span class="cat c-fun">모친상</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882992" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>OK이사이사</b>
+            <span class="meta">· 공지작성: OK이사이사 · 댓글 5</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본인(1인칭) 직접 알림·감사글 </div>
+          <div class="ev-body">이번 저희 모친상에 조문해<br>주시고, 따뜻한 위로와 격려를 <br>보내주신 것에 대해 깊은 감사<br>드립니다.<br>황망한 상황에서 조문해주신 <br>덕분에 잘 모시게 되었습니다.<br>많은 힘과 위로가 되었고<br>오래도록 잊지 않고 기억하겠습니다.<br>감사합니다.<br>05월 17일<br>송진현 배상</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2021" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2021-05-15 유월선 김지태 부고/조문   [訃告]
+故 유월선님께서 별세 하셨기에
+아래와 같이 부고를 전해 드립니다 
+황망한 마음에 일일이 연락 
+드리지 못함을 널리 혜량해
+주시길 바랍니다
+상주
+송기현,송진현,김정옥,변명숙,
+송연,김인수 배상">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2021-05-15</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882987" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>유월선</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 5</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (유월선님께서) </div>
+          <div class="ev-body">[訃告]<br>故 유월선님께서 별세 하셨기에<br>아래와 같이 부고를 전해 드립니다 <br>황망한 마음에 일일이 연락 <br>드리지 못함을 널리 혜량해<br>주시길 바랍니다<br>상주<br>송기현,송진현,김정옥,변명숙,<br>송연,김인수 배상</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2021" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2021-04-30 김지태 (작성자 기준 · 원글확인) 김지태 자녀/가족 결혼   안녕하세요 
+허대식감사님 자제분 좋은 소식이 있어 전해드립니다 
+많이 축복해주세요
+날자:5월1일 
+시간:13시30분 입니다
+이재형♥허별희 결혼식에 초대합니다. - http://wedding.wenus.kr/maiden/0501lh/">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2021-04-30</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882967" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>김지태 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 2</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">안녕하세요 <br>허대식감사님 자제분 좋은 소식이 있어 전해드립니다 <br>많이 축복해주세요<br>날자:5월1일 <br>시간:13시30분 입니다<br>이재형♥허별희 결혼식에 초대합니다. - http://wedding.wenus.kr/maiden/0501lh/</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2021" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2021-04-27 김태기 (작성자 기준 · 원글확인) 김태기 자녀/가족 결혼 5월1일예식장  5월1일예식장참석할실분 11시30분연합회로손올리고오세요">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2021-04-27</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882966" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>김태기 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 김태기 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 5월1일예식장</span></div>
+          <div class="ev-body">5월1일예식장참석할실분 11시30분연합회로손올리고오세요</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2021" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2021-04-16 김지태 (작성자 기준 · 원글확인) 김지태 자녀/가족 결혼   안녕하세요 
+허대식감사님 자제분 좋은 소식이 있어 전해드립니다 
+많이 축복해주세요
+날자:5월1일 
+시간:13시30분 입니다
+이재형♥허별희 결혼식에 초대합니다. - http://wedding.wenus.kr/maiden/0501lh/">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2021-04-16</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882963" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>김지태 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 16</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">안녕하세요 <br>허대식감사님 자제분 좋은 소식이 있어 전해드립니다 <br>많이 축복해주세요<br>날자:5월1일 <br>시간:13시30분 입니다<br>이재형♥허별희 결혼식에 초대합니다. - http://wedding.wenus.kr/maiden/0501lh/</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2021" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2021-04-14 이광락 김지태 부고/조문 세민병원 전문장례식장  [부고알림]
+이광락회원
+장모상
+고인:석순옥님
+발인:4월16일 08시
+빈소:세민병원 전문장례식장 1호실
+주소:대구 서구 국채보상로 302 (평리동)
+장지:명복공원
+같이가실분 
+내일 15일 연합회 사무실 
+오후6시까지 오시면 됩니다
+이광락:대구은행 달구벌사다리차 
+이종락
+2424 6447">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2021-04-14</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882960" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>이광락</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 24</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (이광락회원
+장모) <span class='chip chip-place'>📍 세민병원 전문장례식장</span></div>
+          <div class="ev-body">[부고알림]<br>이광락회원<br>장모상<br>고인:석순옥님<br>발인:4월16일 08시<br>빈소:세민병원 전문장례식장 1호실<br>주소:대구 서구 국채보상로 302 (평리동)<br>장지:명복공원<br>같이가실분 <br>내일 15일 연합회 사무실 <br>오후6시까지 오시면 됩니다<br>이광락:대구은행 달구벌사다리차 <br>이종락<br>2424 6447</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2020" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2020-10-23 정은수 삼성트랜스 부고/조문 전회원이신 정용호사장님 파티마병원  안타까운 소식 전합니다 
+전회원이신 정용호사장님 파티마병원에서 암투병중 돌아가셨습니다
+&amp;lt;부고&amp;gt;
+고인 정용호(10월 23일 10시 47분 별세) 
+상주 : 정은수(아들)(01035320332) 
+빈소 : 수성요양병원장례식장 201호(수성구 동대구로 148(황금동))
+발인 : 10월 25일 아침
+*문상 같이 가실분은 
+내일(24일) 
+연합회사무실로 18시까지 
+아니면 
+장례식장으로 19시까지 오시기바랍니다">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2020-10-23</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882898" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>정은수</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 17</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 상주 : 정은수 확인 <span class='chip chip-place'>📍 전회원이신 정용호사장님 파티마병원</span></div>
+          <div class="ev-body">안타까운 소식 전합니다 <br>전회원이신 정용호사장님 파티마병원에서 암투병중 돌아가셨습니다<br>&amp;lt;부고&amp;gt;<br>고인 정용호(10월 23일 10시 47분 별세) <br>상주 : 정은수(아들)(01035320332) <br>빈소 : 수성요양병원장례식장 201호(수성구 동대구로 148(황금동))<br>발인 : 10월 25일 아침<br>*문상 같이 가실분은 <br>내일(24일) <br>연합회사무실로 18시까지 <br>아니면 <br>장례식장으로 1...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2020" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2020-10-12 홍승한 (작성자 기준 · 원글확인) 홍승한 자녀/가족 결혼   2020년10월24일 m스타하우스 이석민 ♥ 하주영 의 결혼식에 당신을 초대합니다.
+http://self.onvi.co.kr/222297381024.html">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2020-10-12</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882893" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>홍승한 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 홍승한 · 댓글 6</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">2020년10월24일 M스타하우스 이석민 ♥ 하주영 의 결혼식에 당신을 초대합니다.<br>http://self.onvi.co.kr/222297381024.html</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2020" data-cat="칠순/돌/개업" data-money="0" data-conf="0" data-txt="2020-10-01 우성식 (작성자 기준 · 원글확인) 우성식 돌잔치   우예준의 돌잔치에 초대합니다.
+&lt;band:hashtag&gt;#2020년10월11일(일)&lt;/band:hashtag&gt; 06시30분 &lt;band:hashtag&gt;#더플라워&lt;/band:hashtag&gt; 대구두류점">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2020-10-01</span>
+              <span class="cat c-cel">돌잔치</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882889" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 9</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">우예준의 돌잔치에 초대합니다.<br>&lt;band:hashtag&gt;#2020년10월11일(일)&lt;/band:hashtag&gt; 06시30분 &lt;band:hashtag&gt;#더플라워&lt;/band:hashtag&gt; 대구두류점</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2020" data-cat="중병/입원" data-money="0" data-conf="0" data-txt="2020-09-06 삼성트랜스 (작성자 기준 · 원글확인) 삼성트랜스 중병/입원 서울아산병원  척추 명의 충격적 인터뷰!
+ 
+서울아산병원 3층 수술실. 이춘성(56) 정형외과 교수는 조각하는 것처럼 살을 째고 파고 벌리고 깎는 작업을 하는 중이었다. 그는 &#x27;척추 명의(名醫)&#x27;로 소문이 나 있다. 그에게 수술을 받으려면 1년 넘게 기다려야 한다.
+그런 그가 최근 출간한 &#x27;독수리의 눈, 사자의 마음, 그리고 여자의 손&#x27;이라는 책에서 의료계의 &#x27;장삿속&#x27; 수술에 대해 내부 고발을 했다.
+ 
+&quot;척추 수술을 많이 하고 성공률이 어떻다고 자랑하는 병원은 일단 의심하면 된다. 허리디스크의 8할은 감기처럼 자연적으로 낫는다. 수술 안 해도 좋아질 환자에게 돈벌이를 위해 수술을 권하는 것이다. 
+ 
+&#x27;획기적인 새로운 시술법&#x27;치고 검증된 게 없다. 보험 적용도 안 된다. 결국 환자 입장에서는 돈은 돈대로 버리고, 몸은 몸대로 망가진다.&quot;
+―구체적으로 무엇을 두고 그렇게 참지 못하는가?
+ 
+&quot;척추 수술만 예로 들면, 한동안 &#x27;레이저 디스크 수술&#x27;이 유행했다. 레이저 고열로 디스크를 녹인다는 것이다. 그걸로 좋아질 증상이라면 가만 놔둬도 좋아진다. 오히려 시술 시 발생하는 고열로 주변의 뼈나 신경이 화상을 입을 수 있다. 로봇 수술, 몸에 흉터를 안 남긴다는 내시경 수술, 5~10분 만에 디스크를 제거한다는 수핵성형술 등이 나왔다가 사라졌다. 주현미의 노래 제목처럼 &#x27;길면 3년 짧으면 1년&#x27; 딱 이거다. 요즘에는 &#x27;신경성형술&#x27;이 획기적인 치료법인 양 퍼지고 있다.&quot;
+ 
+―시장에서 수요가 있다는 것은 그런 수술을 받아본 환자들이 효과를 봤기 때문이 아닌가?
+&quot;신경성형술은 가느다란 관(管)을 몸에 집어넣는데 그 비용만 200만원이 넘는다. 검증된 적 없는 이런 시술에 왜 고비용을 물어야 하나. 이는 우리나라만의 현상이다. 좀 좋아진 기분이 느껴졌다면 시술 전에 맞은 &#x27;스테로이드&#x27; 주사 효과일 뿐이다.&quot;
+―그들도 같은 전공 의사로서 나름대로 판단이 있지 않을까?
+ 
+&quot;처음에는 양심을 속이고 한다. 그렇게 세 번쯤 반복하면 자신도 그런 시술이 정말 옳다고 믿는다. 사람은 합리적인 게 아니라 자기 합리화를 하는 존재라고 하지 않나.&quot;
+ 
+―그쪽 의사들의 반발을 어떻게 감당하려고 하느냐? 한때 한 척추 전문 병원이 소송을 제기했다가 취소한 것으로 안다.
+ 
+&quot;그런 새로운 시술법을 팔아먹는 쪽에서는 내게 &#x27;당신이 해봤느냐. 안 해보고서 왜 떠드느냐&#x27;고 한다. 도둑질이 나쁘다는 것은 초등학교 때부터 배워서 아는 것이지, 꼭 직접 해봐야 나쁜 줄 아는가. 이런 시술은 보험 적용 대상이 되는 순간부터 횟수가 뚝 떨어진다. 요즘 무릎관절 치료에서 자기 피를 뽑아 주사하는 &#x27;prp 주사&#x27;가 난리다. 내 전공은 아니나 대학병원의 전공의사들과 얘기해보면 이 역시 전혀 검증이 안 됐다.&quot;
+ 
+―새로운 시술법을 부정하면 고전적인 방법이 늘 옳은가?
+ 
+&quot;의료 행위는 인체를 대상으로 하기 때문에 과학적인 검증 과정이 몹시 중요하다. 어떤 치료법이 행여 몇몇 환자에게 효과가 있다고 전체 환자에게 효과가 있을 것이라는 생각도 위험하다. 척추 수술은 현미경을 보면서 손으로 하는 것이다. 획기적인 방법으로 좋아질 환자라면 당초 수술을 하지 않아도 좋아질 환자다. 다시 말해 그건 불필요한 수술이고, 차라리 안 하는 게 맞는다.&quot;
+―허리 디스크 대부분은 수술을 안 받는 게 맞는다는 뜻인가?
+ 
+&quot;척추 수술은 얻는 것보다 잃는 게 더 많다. 상업적인 의사는 환자에게 늘 얻는 것만 말한다. 수술을 했다면 목에 굴레가 씌워진것과 같다. 어떤 예기치 않은 상황에서 다시 문제가 생길 수 있다. 그렇게 재발해 또 수술을 받으면 결과는 더욱 나빠진다.&quot;
+ 
+―선생은 어떤 경우 수술을 결정하나?
+ 
+&quot;수술받아야 할 환자는 꼭 받아야 한다. 가령 척추관협착증이나 척추측만증이 심한 환자는 수술이 아니고는 방법이 없다. 하지만 노인이 &#x27;허리 아프다&#x27;며 수술해달라고 하면, &#x27;감기 걸렸는데 폐를 잘라내나요&#x27; 하고 달랜다. 나이가 들면 허리가 아프게 마련이다. 이를 노화 현상으로 받아들이고 운동하면 된다. 어떤 분들은 &#x27;다른 대학병원에서도 그랬는데 여기서도 똑같은 말만 한다&#x27;며 역정을 낸다.&quot;
+ 
+―이번 책에서 &#x27;광고를 많이 하는 의사, 실적 홍보가 심한 의사, 운동선수나 유명 인사를 치료했다고 떠벌리는 의사는 일단 의심하라&#x27;고 했다 이유는?
+ 
+&quot;흙탕물을 흐리는 미꾸라지는 극소수 의사다. 문제는 그런 의사들이 돈을 잘 벌고 번성하고 젊은 의사들의 모델이 된다. 이 때문에 의료 행위가 왜곡되는 것이다.&quot;
+ 
+―그런 의사들의 경력을 보면 대부분 외국 명문대에서 연수해 선진 의료를 배운 걸로 되어있는데도 그런가?
+ 
+&quot;외국 명문대 병원에서 일주일쯤 어깨너머로 슬쩍 들여다보고 와서는 이력서에 &#x27;어느 대학 연수&#x27;라고 쓴다. 특정 수술법 세미나에 참가비를 내고 하루이틀 참석하고도 &#x27;수술법 연수 과정 수료&#x27;라고 한다. &#x27;교환교수&#x27;니 &#x27;초빙교수&#x27;도 하나같이 사기다. 외국 명문대 병원에서 그런 제도를 운영하지 않는다. 드물게 특정 분야의 대가라면 몰라도. 그런 타이틀을 앞세우고 방송에 자주 출연하면 우리 사회에서 스타 의사로 대접받는다.&quot;">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2020-09-06</span>
+              <span class="cat c-med">중병/입원</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882872" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>삼성트랜스 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 서울아산병원</span></div>
+          <div class="ev-body">척추 명의 충격적 인터뷰!<br> <br>서울아산병원 3층 수술실. 이춘성(56) 정형외과 교수는 조각하는 것처럼 살을 째고 파고 벌리고 깎는 작업을 하는 중이었다. 그는 &#x27;척추 명의(名醫)&#x27;로 소문이 나 있다. 그에게 수술을 받으려면 1년 넘게 기다려야 한다.<br>그런 그가 최근 출간한 &#x27;독수리의 눈, 사자의 마음, 그리고 여자의 손&#x27;이라는 책에서 의료계의 &#x27;장삿속&#x27; 수술에 대해 내부 고발을 했다.<br> <br>...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2020" data-cat="부고/장례" data-money="0" data-conf="0" data-txt="2020-08-21 삼성트랜스 (작성자 기준 · 원글확인) 삼성트랜스 부고/조문   송진현회원과 통화한 바 
+우리회에서 정한 직계가족(장인,장모포함) 사망시 재정집행을 마지막 두번째로 
+장모상으로 챙기기로 하였습니다. 
+조문은 상주가 코르나때문에 오지말라는 요청이 있어 우리회에서는 안가겠습니다.
+*마음전하는곳:송진현 010-4916-2414 대구은행:077-08-040957-7">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2020-08-21</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882864" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>삼성트랜스 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">송진현회원과 통화한 바 <br>우리회에서 정한 직계가족(장인,장모포함) 사망시 재정집행을 마지막 두번째로 <br>장모상으로 챙기기로 하였습니다. <br>조문은 상주가 코르나때문에 오지말라는 요청이 있어 우리회에서는 안가겠습니다.<br>*마음전하는곳:송진현 010-4916-2414 대구은행:077-08-040957-7</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2020" data-cat="부고/장례" data-money="0" data-conf="0" data-txt="2020-08-21 홍승한 (작성자 기준 · 원글확인) 홍승한 부고/조문   회원님들~~
+안녕하십니까..
+다들 바뿌시겠지만,
+시간 되는분께서는 
+연합회사무실 6시까지 오셔서
+함께 조문 드리러 가시겠습니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2020-08-21</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882863" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>홍승한 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 홍승한 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">회원님들~~<br>안녕하십니까..<br>다들 바뿌시겠지만,<br>시간 되는분께서는 <br>연합회사무실 6시까지 오셔서<br>함께 조문 드리러 가시겠습니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2019" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2019-12-02 이규섭 삼성트랜스 부고/조문   제목 [訃告] 故  이규섭님께
+[訃告]
+故  이규섭님께서 별세 하셨기에
+아래와 같이 부고를 전해 드립니다 
+■부고(확인)■
+https://samga.co.kr/obituary.do?bn=83689
+
+황망한 마음에 일일이 연락 
+드리지 못함을 널리 혜량해
+주시길 바랍니다
+상주
+이재호,명호,민호,강미숙,
+배정숙,이순옥,현희,최점식,
+김현구 배상">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2019-12-02</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882689" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>이규섭</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 16</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (이규섭님께서) </div>
+          <div class="ev-body">제목 [訃告] 故  이규섭님께<br>[訃告]<br>故  이규섭님께서 별세 하셨기에<br>아래와 같이 부고를 전해 드립니다 <br>■부고(확인)■<br>https://samga.co.kr/obituary.do?bn=83689<br><br>황망한 마음에 일일이 연락 <br>드리지 못함을 널리 혜량해<br>주시길 바랍니다<br>상주<br>이재호,명호,민호,강미숙,<br>배정숙,이순옥,현희,최점식,<br>김현구 배상</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2018" data-cat="칠순/돌/개업" data-money="0" data-conf="1" data-txt="2018-09-30 우성식 우성식 개업   ♡요가랑 필라테스 개업식에 초대합니다♡
+*일시: 10월7일 일요일 오전11시
+*장소: 달서구 당산로85  4층
+결실의 계절을 맞이하여
+귀하와 귀댁에 행복과 건강이
+늘 함께 하시길 기원합니다
+평소 여러분의 도움과 보살핌에
+힘 입어 이번에 제가 요가랑필라테스를 
+개업하고 자축의 자리를 갖고자합니다
+바쁘실 줄 아오나 부디 착석하시여 자리를 빛내 주시고
+많은 격려부탁드리겠습니다
+감사합니다.      우성식 올림.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2018-09-30</span>
+              <span class="cat c-cel">개업</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882388" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 4</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본인(1인칭) 직접 알림·감사글 </div>
+          <div class="ev-body">♡요가랑 필라테스 개업식에 초대합니다♡<br>*일시: 10월7일 일요일 오전11시<br>*장소: 달서구 당산로85  4층<br>결실의 계절을 맞이하여<br>귀하와 귀댁에 행복과 건강이<br>늘 함께 하시길 기원합니다<br>평소 여러분의 도움과 보살핌에<br>힘 입어 이번에 제가 요가랑필라테스를 <br>개업하고 자축의 자리를 갖고자합니다<br>바쁘실 줄 아오나 부디 착석하시여 자리를 빛내 주시고<br>많은 격려부탁드리겠습니다<br>감사합니다.     ...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2018" data-cat="칠순/돌/개업" data-money="0" data-conf="1" data-txt="2018-08-26 우성식 우성식 돌잔치   오늘 비오는 날씨에도 아린이 돌잔치에 
+참석하여주셔서 감사합니다.
+회원여러분들 덕분에
+무사히 마쳤습니다 고맙습니다 감사합니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2018-08-26</span>
+              <span class="cat c-cel">돌잔치</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882350" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본인(1인칭) 직접 알림·감사글 </div>
+          <div class="ev-body">오늘 비오는 날씨에도 아린이 돌잔치에 <br>참석하여주셔서 감사합니다.<br>회원여러분들 덕분에<br>무사히 마쳤습니다 고맙습니다 감사합니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2018" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2018-02-22 이광락 삼성트랜스 부고/조문 2월 24일 08시30분 장례식장  &amp;lt;부고&amp;gt;
+사무국장 이광락회원의 부친께서 금일 19시에 노환으로 별세하셨습니다.
+발인:2월 24일 08시30분
+장례식장: 상주성모병원 특1호실(상주시 냉림서성길9)
+054)535-6000
+장지:선산공원묘지">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2018-02-22</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882167" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>이광락</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 19</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (이광락회원의) <span class='chip chip-place'>📍 2월 24일 08시30분 장례식장</span></div>
+          <div class="ev-body">&amp;lt;부고&amp;gt;<br>사무국장 이광락회원의 부친께서 금일 19시에 노환으로 별세하셨습니다.<br>발인:2월 24일 08시30분<br>장례식장: 상주성모병원 특1호실(상주시 냉림서성길9)<br>054)535-6000<br>장지:선산공원묘지</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2018" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2018-01-31 장수근 이광락 모친상 모친상 1월31일 소천 대구전문장례식장  - 부  고-
+장수근회장 모친상
+1월31일 소천
+대구전문장례식장108호
+발인:2월2일09:00
+장지: 현대2공원묘지
+고인의명복을빕니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2018-01-31</span>
+              <span class="cat c-fun">모친상</span>
+              <span class='chip chip-merge'>관련글 2건 병합</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268882139" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>장수근</b>
+            <span class="meta">· 공지작성: 이광락 · 댓글 23</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;- 부  고-
+장수근회장 모친상
+1월31일 소천&#x27;) <span class='chip chip-place'>📍 모친상 1월31일 소천 대구전문장례식장</span></div>
+          <div class="ev-body">- 부  고-<br>장수근회장 모친상<br>1월31일 소천<br>대구전문장례식장108호<br>발인:2월2일09:00<br>장지: 현대2공원묘지<br>고인의명복을빕니다.</div>
+          <div class="ev-extra"><a class='btn-link sub' href='https://band.us/band/3724018/post/1268882144' target='_blank'>연관글(2018-02-05)</a></div>
+        </div>
+        <div class="ev-card" data-yr="2017" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2017-04-28 조광래 이광락 장남/아들 결혼   조광래회원 장남 결혼식 알려드립니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2017-04-28</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              <span class='chip chip-merge'>관련글 2건 병합</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881836" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>조광래</b>
+            <span class="meta">· 공지작성: 이광락 · 댓글 7</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (조광래회원 장남) </div>
+          <div class="ev-body">조광래회원 장남 결혼식 알려드립니다.</div>
+          <div class="ev-extra"><a class='btn-link sub' href='https://band.us/band/3724018/post/1268881842' target='_blank'>연관글(2017-05-01)</a></div>
+        </div>
+        <div class="ev-card" data-yr="2017" data-cat="중병/입원" data-money="1" data-conf="0" data-txt="2017-02-12 삼성트랜스 (작성자 기준 · 원글확인) 삼성트랜스 중병/입원 가벼운 사고라도 병원 지급 ☆교통사고 사고처리 10계명 ☆
+♧피해자 사고처리 10계명 ♧
+1.사고가 나면 치료부터 받아라.
+- 가벼운 사고라도 병원에서 꼭 치료받는다.
+- 부상으로 받는 최저 보상금은 9만5000원  
+2.입원이 통원보다 낫다.
+- 입원하면 통원 치료보다 보상금을 많이 받는다.
+- 통원 치료할 경우 일주일에 한 번 정도는 병원에 간다.
+3.과실을 냉정히 판단하라.
+- 가해자가 잘못했다는 확인서를 받아두면 좋다.
+- 사고 증거물을 모으고 경찰에게 자기 주장을 또박또박 밝힌다.
+- 보험사끼리 과실을 결정하지 못하게 한다.
+4.정보를 공개하지 마라.
+- 가해자측 보험사에는 이름, 연락처, 주소만 알려준다.
+- 의무기록 열람에 동의하면 손해다. 
+5.직업은 적극 pr하라.
+- 직업은 두리뭉실하게 밝힌다.
+- 소득은 많다고 주장한다. 
+6.지급기준에 현혹되지 마라.
+- 법원 판결로 받을 수 있는 보상금이 보험사가 준다는 금액보다 많다.
+- 보험약관상 보상이 안 된다는 말은 믿지 마라.
+- 소송에 대비해 영수증, 소견서, 사진증거물 등을 챙겨둔다.
+7.민원제도를 이용하라.
+- 보험사와 다툼이 생기면 민원을 내라.
+- 금융감독원(국번없이 1332), 소비자보호원(02-3460-3000)  
+8.장해진단서는 유리하게 받아라.
+- 장해진단서는 가능한 높게 받는다.
+- 종합병원에서 치료비 추정서를 발급받으면 더 좋다.
+- 보험사가 추천하는 병원은 피한다.
+9.합의에서 승리하라.
+- 보험사가 제시한 합의금의 2~3배를 요구한다.
+- 소송까지 간다고 각오하라. 
+10.전문가의 도움을 받아라.
+- 무료 보상 상담 서비스를 이용한다.
+- 팍스인슈 전문가 무료상담 02-559-1517 
+- 변호사 선임은 마지막 수단이다.
+♧사고 쳤습니다.
+    가해자 사고처리 10계명 ♧
+1.피해물을 확인합니다.
+-피해자에게 사과합니다.
+-피해가 어느 정도인지 꼼꼼히 살펴봅니다.
+2.인적사항과 연락처를 교환합니다.
+-운전면허증을 주면 안됩니다.
+-각서는 절대 쓰지 말아야 합니다.
+-피해자가 차를 수리할 때 연락달라고 말합니다.
+3.사고현장을 보존합니다.
+-사고 흔적을 표시하거나 사진찍어둡니다.
+-목격자가 있다면 확인서, 연락처를 받아둡니다.
+-차를 안전지대로 옮깁니다.
+4.피해자를 병원에 데려갑니다.
+1)가벼운 부상 
+피해자가 아주 가벼운 부상을 입었더라도 병원치료를 받게 합니다.
+-피해자가 괜찮다고 해도 연락처는 알아둬야 뺑소니로 몰리지 않습니다.
+-병원 직원에게 차량번호와 가입 보험사를 알려줍니다.
+2)중상 
+-119구조대나 병원 구급차를 부릅니다.
+-시간이 있다면 사고 증거물을 모읍니다.
+-차가 크게 부셔졌다면 보험사 긴급출동서비스를 이용합니다.
+5.사고가 클 때만 경찰에 신고합니다.
+-경찰 신고는 사고 운전자에게 불리합니다.
+-최소한 벌금을 내거나 벌점을 받게 됩니다.
+-벌금은 보통 100만원 이상입니다.
+6.보험사는 개인비서입니다.
+-사고가 나면 보험사에 연락해 해결방법을 물어봅니다.
+-보험사가 사고처리해줬다고 무조건 보험료가 올라가지는 않습니다.
+-보험사는 피해자의 무리한 요구를 막아줍니다.
+7.경찰에게 자신의 주장을 당당히 밝힙니다.
+-진술내용과 조서내용이 다르면 꼭 지적합니다.
+-조사결과가 잘못됐다면 민원냅니다.
+-민원접수처:해당 경찰서 상급기관 (지방경찰청, 경찰청, 검찰청)  
+8.형사합의해야 할 때는 전문가의 도움을 받습니다.
+-형사합의는 피해자에게 돈을 줘 형사처벌을 가볍게 하는 것입니다.
+-사망, 뺑소니 등 처벌이 무거운 사고를 냈을 때 해야 합니다. 
+-손해사정인, 변호사 등 전문가에게 맡깁니다. 
+9.민사책임은 보험금만으로 충분합니다.
+-보험사에 사고처리를 맡겼다면 보험사가 모두 책임집니다.
+-보험사가 보상 않는 손해는 가해자에게도 책임없습니다.
+-피해자가 귀찮게 하더라도 보험사와 해결하라고 밝힙니다.
+10.사고처리 결과를 확인합니다.
+-보험 처리로 보험료가 얼마나 늘어나는지 알아봅니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2017-02-12</span>
+              <span class="cat c-med">중병/입원</span>
+              <span class='chip chip-money'>💰 지급</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881726" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>삼성트랜스 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 가벼운 사고라도 병원</span></div>
+          <div class="ev-body">☆교통사고 사고처리 10계명 ☆<br>♧피해자 사고처리 10계명 ♧<br>1.사고가 나면 치료부터 받아라.<br>- 가벼운 사고라도 병원에서 꼭 치료받는다.<br>- 부상으로 받는 최저 보상금은 9만5000원  <br>2.입원이 통원보다 낫다.<br>- 입원하면 통원 치료보다 보상금을 많이 받는다.<br>- 통원 치료할 경우 일주일에 한 번 정도는 병원에 간다.<br>3.과실을 냉정히 판단하라.<br>- 가해자가 잘못했다는 확인서를 받아두...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2017" data-cat="부고/장례" data-money="0" data-conf="0" data-txt="2017-01-15 이광락 (작성자 기준 · 원글확인) 이광락 부친상 배순희 부친상 장례식장  *부 고*
+배순희 부친상
+장례식장:대구기독병원 지하(두류네거리)
+발인:1월17일
+16일 저녁에 문상예정입니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2017-01-15</span>
+              <span class="cat c-fun">부친상</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881684" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>이광락 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 이광락 · 댓글 9</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 배순희 부친상 장례식장</span></div>
+          <div class="ev-body">*부 고*<br>배순희 부친상<br>장례식장:대구기독병원 지하(두류네거리)<br>발인:1월17일<br>16일 저녁에 문상예정입니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2017" data-cat="칠순/돌/개업" data-money="0" data-conf="0" data-txt="2017-01-06 강신만 (작성자 기준 · 원글확인) 강신만 돌잔치   우예린에 첫돌잔치에 초대합니다^^
+어느덧 우리아기 예린이가 한살 생일잔치를
+하게되었습니다 바쁘시겠지만
+귀한걸음하셔서 세상에 첫발을 딧는 예린이의 생일을   
+축하해주시면 정말 감사하겠습니다
+2017년 1월8일 일요일 6시반
+반월당  더 플라워
+아빠 우성식(대덕이사 )
+엄마 차영채 올림.
+예린이의 첫번째 생일잔치 입니다.
+바쁘시더라도 부디 참석하시어 자리를 빛내 주시기 바랍니다.
+■아빠: 우성식
+■엄마: 차영채 
+■일시: 2017.01.08 
+■시간: 6시30분 
+■장소: 더플라워반월당 
+ ▶돌잔치 모바일초대장 보기◀ 
+ http://egmcard.com/wooyerin">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2017-01-06</span>
+              <span class="cat c-cel">돌잔치</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881666" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>강신만 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 강신만 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">우예린에 첫돌잔치에 초대합니다^^<br>어느덧 우리아기 예린이가 한살 생일잔치를<br>하게되었습니다 바쁘시겠지만<br>귀한걸음하셔서 세상에 첫발을 딧는 예린이의 생일을   <br>축하해주시면 정말 감사하겠습니다<br>2017년 1월8일 일요일 6시반<br>반월당  더 플라워<br>아빠 우성식(대덕이사 )<br>엄마 차영채 올림.<br>예린이의 첫번째 생일잔치 입니다.<br>바쁘시더라도 부디 참석하시어 자리를 빛내 주시기 바랍니다.<br>■아빠: 우성...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2016" data-cat="칠순/돌/개업" data-money="0" data-conf="0" data-txt="2016-12-08 우성식 (작성자 기준 · 원글확인) 우성식 돌잔치   우예린돌잔치에 초대합니다~^^
+예린이의 첫번째 생일잔치 입니다.
+바쁘시더라도 부디 참석하시어 자리를 빛내 주시기 바랍니다.
+■아빠: 우성식
+■엄마: 차영채 
+■일시: 2017.01.08 
+■시간: 6시30분 
+■장소: 더플라워반월당 
+ ▶돌잔치 모바일초대장 보기◀ 
+ http://egmcard.com/wooyerin">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2016-12-08</span>
+              <span class="cat c-cel">돌잔치</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881611" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">우예린돌잔치에 초대합니다~^^<br>예린이의 첫번째 생일잔치 입니다.<br>바쁘시더라도 부디 참석하시어 자리를 빛내 주시기 바랍니다.<br>■아빠: 우성식<br>■엄마: 차영채 <br>■일시: 2017.01.08 <br>■시간: 6시30분 <br>■장소: 더플라워반월당 <br> ▶돌잔치 모바일초대장 보기◀ <br> http://egmcard.com/WOOYERIN</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2016" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2016-09-01 장감사 우성식 빙모상   장감사님 빙모상
+조문가실분 인원체크 하겠습니다
+조문가실분들은 아래 댓글로
+참석이라고 적어주십시요
+출발은 내일 오후 연합회에 3시ㅡ3시반
+출발하겠습니다">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2016-09-01</span>
+              <span class="cat c-fun">빙모상</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881492" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>장감사</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 8</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (장감사님 빙모) </div>
+          <div class="ev-body">장감사님 빙모상<br>조문가실분 인원체크 하겠습니다<br>조문가실분들은 아래 댓글로<br>참석이라고 적어주십시요<br>출발은 내일 오후 연합회에 3시ㅡ3시반<br>출발하겠습니다</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2016" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2016-09-01 장수근 우성식 빙모상 9월1일 새벽 별세 3일 발인 장례식장  통일이사 공지
+삼성익스프레스 장수근 감사님 빙모상
+9월1일 새벽 별세
+3일 발인
+장례식장은 성남시 장례식장 별관5호
+경기도 성남시 중원구 갈현동112
+031)751.0724
+조문은
+내일 오후쯤에 연합회에서 같이 
+출발했으면합니다
+삼가고인의명복을 빕니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2016-09-01</span>
+              <span class="cat c-fun">빙모상</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881491" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>장수근</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 9</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;통일이사 공지
+삼성익스프레스 장수근 감사님 빙모&#x27;) <span class='chip chip-place'>📍 9월1일 새벽 별세 3일 발인 장례식장</span></div>
+          <div class="ev-body">통일이사 공지<br>삼성익스프레스 장수근 감사님 빙모상<br>9월1일 새벽 별세<br>3일 발인<br>장례식장은 성남시 장례식장 별관5호<br>경기도 성남시 중원구 갈현동112<br>031)751.0724<br>조문은<br>내일 오후쯤에 연합회에서 같이 <br>출발했으면합니다<br>삼가고인의명복을 빕니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2016" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2016-08-20 조광래 우성식 부고/조문 조문은 내일 저녁에 갔으면합니다 장례식장  ☆통일이사연합공지
+오늘 새벽 조광래회원 모친 별세
+발인은 8월22일
+장지는 하양 집안 문중산
+조문은 내일 저녁에
+갔으면합니다
+장례식장은 대구의료원201호입니다
+회원분들 많은 위로부탁드립니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2016-08-20</span>
+              <span class="cat c-fun">부고/조문</span>
+              <span class='chip chip-merge'>관련글 2건 병합</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881467" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>조광래</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 21</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (조광래회원 모친) <span class='chip chip-place'>📍 조문은 내일 저녁에 갔으면합니다 장례식장</span></div>
+          <div class="ev-body">☆통일이사연합공지<br>오늘 새벽 조광래회원 모친 별세<br>발인은 8월22일<br>장지는 하양 집안 문중산<br>조문은 내일 저녁에<br>갔으면합니다<br>장례식장은 대구의료원201호입니다<br>회원분들 많은 위로부탁드립니다.</div>
+          <div class="ev-extra"><a class='btn-link sub' href='https://band.us/band/3724018/post/1268881480' target='_blank'>연관글(2016-08-29)</a></div>
+        </div>
+        <div class="ev-card" data-yr="2016" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2016-07-27 한우를 김태기 개업 어지면 문을 닫는다 83 제주신라호텔  [전국 맛집 100선]
+번호/식당/ 주소 /전화/ 주메뉴 /소개
+1 봉포활어회센터 16호 석이네 강원도 고성군 토성면 봉포리 1-5 033-633-1699 모둠회(2인) 5만원 봉포항 어민들이 운영하는 회 센터. 강릉에서도 먹으로 온다
+2 88생선구이 강원도 속초시 중앙동 468-55 033-633-8892 생선모둠구이정식 1만2천원 속초 전통의 생선구이집. 온갖 종류의 생선구이를 맛볼 수 있다
+3 단천식당 강원도 속초시 청호동 842 033-632-7828 명태회냉면 5천원 속초 아바이마을에서 3대째 함흥식 회냉면을 팔고 있다
+4 비수구미 민박 강원도 화천시 화천읍 동촌2리 2715 033-442-0415 정식 1만원 오지마을 비수구미에서 조우하는 시골 밥상의 향연. 된장 맛이 기억에 생생하다
+5 산골나들이 강원도 인제군 기린면 진동리 109-5 033-461-9643 산채비빔밥 1만원,약초주먹밥 8천원 곰배령 주민이 곰배령에서 나는 각종 산마물로 차린 밥상
+6 담치마을 강원도 양양군 양양읍 남문리 191-11 033-673-0012 섭국 9천원 동해바다에서 나는 섭으로 끓인 국인 진득하면서도 담백하다
+7 동해횟집 강원도 양양군 손양면 수산리 69-1 033-672-3739 모둠회(4인) 8만원 딱히 정해진 메뉴가 없다. 주인이 그날 그날 낚시로 잡은 생선이 회로 나온다
+8 우미닭갈비 강원도 춘천시 조양동 47-8 033-257-4705 닭갈비 1만원 춘천 하면 닭갈비. 춘천 닭갈비 하면 이 집이다. 1970년 문을 열었다
+9 실비막국수 강원도 춘천시 소양로2가 127-1 033-254-2472 막국수 6천원 1967년 개업 이래 줄곧 막국수를 말아온 집. 주문이 들어가야 반죽을 시작한다
+10 고분옥할머니순두부 강원도 강릉시 초당동 308-11 033-652-1897 순두부찌개 7천원 강릉 초당순두부의 절대 강자. 고분옥(84) 할머니가 64년째 주방에 있다
+11 송정 해변막국수 강원도 강릉시 송정동 창해로 95-4 송정해수욕장 033-652-2611 막국수 6천원 고(故) 정주영 현대 회장이 자주 들렀다는 메밀막국수집
+12 서지초가뜰 강원도 강릉시 난곡동 264 033-646-4430 못밥 1만5천원, 질상 2만원 모내기 때 먹었던 못밥이 상차림으로 나오는 강릉 향토음식점
+13 현대막국수 강원도 평창군 창동리 384-8 033-335-0314 비빔막국수 7천원, 물막국수 6천원 메밀국수 늘어선 시장골목에서 이 집 앞에만 긴 줄이 서 있다
+14 황태회관 강원도 평창군 대관령면 횡계리 348-4 033-335-5795 황태찜(3인) 3만원, 황태해장국 7천원 용평리조트 근처에 있는 전통의 맛집. 요즘엔 외국인이 더 많다
+15 대관령한우타운 강원도 평창군 대관령면 횡계리 376-46 033-336-2150 갈빗살(100g) 1만1천원 대관령 일대에서 가장 큰 평창 한우 전문점.1++등급 한우만 사용한다
+16 납작식당 강원도 평창군 대관령면 횡계리 325-7 033-335-5477 오삼불고기(2인) 2만4천원 허름하다고 얕보지 마시라. 40년 전통의 오삼불고기 전문점이다
+17 송어의 집 강원도 평창군 평창읍 상리 239 033-332-0505 송어회(1kg) 3만원 1975년부터 송어 양식장을 하는 가족이 운영하는 식당. 1년생 암컷 송어로 회를 뜬다
+18 윤가네 한우마을 강원도 정선군 고한읍 고한리 62-48 033-592-2920 등심,갈빗살(180g) 3만원 하이원리조트에서 손님을 접대하면 으레 가는 고깃집
+19 옥산장 강원도 정선군 여량면 여량리 149-30 033-562-0739 곤드레밥 7천원, 매운탕(4인) 4만원 역사와 전통을 자랑하는 아우라지의 전통 식당 겸 여관
+20 동광식당 강원도 정선군 정선읍 봉양리 50-3 033-563-0437 콧등치기 국수 5천원 메밀로 만든 정선 향토음식 콧등치기 국수를 맛깔나게 내는 집
+21 바다횟집 강원도 삼척시 정하동 41-9 033-574-3543 곰치국 1만2천원 삼척항 초입에 늘어선 곰치국집 중에서 가장 줄이 긴 집
+22 초곡어촌계 직판장 옥수2호 강원도 삼척시 근덕면 초곡리 20-38 033-573-1821 모둠회(4인) 10만원 초곡 어촌계에서 직접 운영하는 회센터. 싸고 푸짐하다
+23 장릉 보리밥집 강원도 영월군 영월읍 영흥리
+1101-10 033-374-3986 보리밥 7천원 1972년에 문을 연 보리밥집. 손수 농사를 지은 채소를 쓴다
+24 현대실비 강원도 태백시 황지동 38-463 033-552-6324 등심(200g) 2만3천원 태백시내에 있는 한우 연탄구이집. 과거 광부가 먹던 방식으로 한우를 구워 먹는다
+25 구와우 순두부 강원도 태백시 황지동 289-1 033-552-7220 순두부 6천원 아침마다 두부를 만들어 팔고, 다 팔리면 문을 닫는다
+26 향우촌 경상북도 울릉군 울릉읍 도농리 226-3 054-791-8383 숯불구이(150g) 모둠 2만원 울릉도를 대표하는 울릉약소구이집. 이명박 전 대통령이 들른 집이다
+27 99식당 경상북도 울릉군 울릉읍 도농리 150-6 054-791-2287 오징어 내장탕 9천원 울릉도에서는 오징어 내장으로 맑은 탕을 끓여낸다. 놀라운 맛이다
+28 등대횟집 경상북도 울진군 후포면 후포리 1162 054-788-2556 전복죽 1만4천원 후포항에서 30년 넘게 전복죽을 팔고 있는 집. 주인이 해녀 출신이다
+29 부숙한정식 경상북도 안동시 목성동 38-8 054-855-8898 한정식 1만5천원 안동 양반식 밥상을 저렴하게 먹을 수 있는 집
+30 홍성 식육식당 경상북도 상주시 남성동 85-46 054-535-6608 갈빗살(150g) 1만5천원 조선시대 진상품이었다는 상주 한우를 맛볼 수 있다
+31 화림산가든 경상북도 영덕군 영덕읍 화개리 558 054-734-1077 은어회(2인) 3만원, 은어구이 2만5천원 오십천에서 잡은 은어를 회로 먹을 수 있는 집. 지금(7월)이 제철이다
+32 환여횟집 경상북도 포항시 북구 두호동 190-9 054-251-8847 물회 1만2천원 포항이 자랑하는 명품 물횟집. 과일을 첨가해 만든 육수가 개운하다
+33 다경한우숯불구이 경상북도 경주시 산내면 의곡리 159-1 054-751-1123 갈빗살,등심(130g) 1만8천원 경부고속도로 건천ic 입구 경주 한우타운의 터줏대감
+34 요석궁 경상북도 경주시 교동 59-2 054-772-3347 한정식 3만3천원, 6만6천원 ,9만9천원 경주 최부자집 후손이 운영하는 한정식집. 품위가 느껴지는 맛이다
+35 월산식육식당 경상남도 함양군 마천면 가흥리 609-2 055-962-5025 흑돼지 소금구이(200g) 9천원 식당과 정육점을 함께 하는 집. 신선한 지리산 흑돼지를 먹을 수 있다
+36 진주냉면 경상남도 진주시 강남동 141-1 055-756-2525 냉면 8천원 황덕이(84) 할머니가 60년 넘게 운영하고 있는 전통의 진주냉면집
+37 천황식당 경상남도 진주시 대안동 4-1 055-741-2646 비빔밥 8천원, 육회 3만원 1927년 문을 연 이래 3대째 이어오며 진주비빔밥을 만들고 있다
+38 유정장어 경상남도 진주시 동성동 16-15 055-746-9235 장어소금구이,양념구이 1만8천원 40년 전통의 장어요리 집. 진주 남강변 장어구이 골목에 있다
+39 여여식당 경상남도 하동군 하동읍 광평리 223-6 055-884-0080 재첩국 8천원 지리산 시인 박남준이 추천한 섬진강 재첩국집
+40 자작나무 경상남도 창원시 성산구 상남동 31-7 055-286-2233 월남쌈 1만1천원 상공회의소 및 창원시 공식 맛집이며, 조미료를 안쓰는 착한식당
+41 통영참복 경상남도 통영시 도남동 495-3 055-641-4855 졸복국 1만원, 복지리 1만2천원 한려해상국립공원 관리공단 직원이 추천한 복요리 전문점이다
+42 기장곰장어 부산광역시 기장군 기장읍 시랑리 571-3 051-721-2934 짚불구이(2인) 5만원 1920년대부터 자갈치시장에서 장어를 팔던 집안이 하는 짚불구이 장어집
+43 동래 할매파전 부산광역시 동래구 북천동 367-2 051-552-0792 동래파전 2만원 80년이 넘는 역사를 자랑하는 동래파전의 전설. 파전이 시루떡처럼 두껍다
+44 가야밀면 부산광역시 진구 가야2동 191-5 051-891-2483 밀면 5천원 부산 향토음식 밀면을 대표하는 밀면의 명가
+45 쌍둥이 돼지국밥 부산광역시 남구 대연1동 887-1 051-628-7020 돼지국밥 5천5백원 아직도 부산 돼지국밥을 모르는 외지인을 보면 부산 사람들이 끌고 가는 집
+46 수정궁횟집 부산광역시 수영구 민락동 181-166 051-753-2811 수향오찬1인 3만원, 수정궁정찬 9만원 광안리에 늘어선 횟집 중에서 품격이 돋보이는 고급 횟집
+47 금수복국 부산광역시 해운대구 중1동 1394-65 051-742-3600 복국 1만원 전국에 분점 8개를 거느린 해운대 금수복국 본점. 1970년에 문을 열었다
+48 초원복국 부산광역시 해운대구 대연3동 18-8 051-628-3935 은복지리 1만원 부산에서는 금수복국보다 초원복국이 더 좋다는 사람도 많다
+49 속 시원한 대구탕 부산광역시 해운대구 중2동 1480-1 051-747-1666 대구탕 9천원 해운대 달맞이고개에 있는 대구탕집. 맑은 국물이 의외로 매콤하다
+50 수민이네 부산광역시 해운대구 중2동 595-4 051-701-7661 조개구이(2인) 3만원 청사포 조개구이 포장마차촌의 지존. 자정 이후 &#x27;딱 한잔만 더&#x27;가 생각날 때 권한다
+51 달봉이횟집 부산광역시 중구 남포동4가 37-1 051-256-3340 전복 코스요리 3만원 횟집 즐비한 자갈치시장에서 사람들로 늘 북적이는 집
+52 일해옥 전라북도 군산시 월명동 17-7 063-443-0999 콩나물국밥 5천원 20년 가까이 콩나물국밥만 팔고 있는 집. 콩나물국밥도 줄 서서 먹는다
+53 복성루 전라북도 미원동 332 063-445-8412 짬뽕 7천원 소위 전국 3대 짬뽕집으로 꼽히는 집. 1시간 대기는 감수해야 한다
+54 진미식당 전라북도 익산시 황등면 황등리 902-11 063-856-4422 육회비빔밥 7천~9천원 일제강점기부터 육회비빔밥을 파는 고집의 맛집
+55 금강식당 전라북도 무주군 무주읍 읍내리 246-7 063-322-0979 어죽 6천원 무주구천동 어귀에 있는 전통의 어죽집. 국물이 전혀 안 비리다
+56 가족회관 전라북도 전주시 완산구 중앙동 3가 80 063-284-0982 전주비빔밥 1만2천원 전주 음식명인 1호 김년임(76) 할머니가 주인인 전주비빔밥집
+57 삼일관 전라북도 전주시 완산구 고사동 451 063-284-8964 통나물국밥 5천원 1978년부터 콩나물국밥을 파는 전주의 대표적인 맛집
+58 변산 명인 바지락죽 전라북도 부안군 변산면 대항리 97 063-584-7171 바지락죽 8천원 새만금바지락죽을 파는 집 중에서 원조로 통하는 집
+59 연기식당 전라북도 고창군 아산면 삼인리 29-29 063-561-3815 갯벌풍천장어 3만6천원 개업 50년을 자랑하는 풍천장어집. 선운사 어귀에 있다
+60 새집추어탕 전라북도 남원시 천거동 160-206 063-625-2443 추어탕 8천원, 추어숙회(2인) 3만원 미꾸라지를 통째로 요리한 추어숙회를 전국에 퍼뜨린 주인공이다
+61 덕인갈비 전라남도 담양군 담양읍 담주리 85-2 061-381-3991 떡갈비(200g) 2만7천원 1960년부터 담양떡갈비를 파는 집. 한우만 고집한다
+62 용궁산장 전라남도 곡성군 죽곡면 하한리 946-3 061-362-8346 참게탕(2인) 3만원 섬진강 참게탕으로 유명한 집. 압록역 근처에 있다
+63 송정떡갈비 광주광역시 광산구 송정동 826-3 062-944-1439 떡갈비 1만1천원 40년 넘게 광주 떡갈비 골목을 지키고 있는 터줏대감
+64 대흥식당 전라남도 함평군 함평읍 기각리 982-25 061-332-3953 육회3만원, 비빔밥 7천원 함평 한우만 쓰는 육회집. 대를 이어 육회를 만들고 있다
+65 홍어1번지 전라남도 나주시 영산동 252-7 061-332-7444 홍어 코스요리 3만원 국내 홍어 명인 1호(문화예술교류회 2007선정) 안국현(56)씨가 운영하는 영산포 맛집
+66 나주곰탕 하얀집 전라남도 나주시 중앙동 48-17 061-333-4292 곰탕 7천원 나주곰탕 하면 떠오르는 집. 3대째 곰탕 국물을 우려내고 있다
+67 영란횟집 전라남도 목포시 만호동 1-5 061-244-0311 민어회(2인) 4만5천원 남도 민어의 명가로 통하는 집. 유달산 자락에 있다
+68 천일식당 전라남도 해남군 해남읍 읍내리 34-1 061-536-4001 떡갈비 한정식 2만5천원 해남 떡갈비로 유명한 집. 한 상 거하게 차려서 나온다
+69 해태식당 전라남도 강진군 강진읍 남성리 33 061-434-2486 한정식 2만5천원 유홍준 전 문화재청장이 국내 3대 한정식집으로 인정한 남도 한정식집
+70 목리장어센터 전라남도 강진군 강진읍 목리 31-1 061-432-9292 장어 양념 구이 2만2천원 남도에서 손꼽히는 장어집. 장어젓갈을 꼭 먹어볼 것
+71 국일식당 전라남도 보성군 벌교읍 벌교리 624 061-857-0588 꼬막정식 1만5천원 벌교 명물 꼬막을 40년 넘도록 팔고 있는 집
+72 조계산 보리밥집 전라남도 순천시 송광면 장안리 522 061-754-3756 보리밥 6천원 송광사에서 2시간 넘게 산을 올라야 맛볼 수 있는 보리밥의 맛
+73 강변장어구이집 전라남도 순천시 대대동 594 061-742-4233 장어구이 2만5천원 순천만에서 나는 장어를 내놓는 장어구이집. 순천시청 공무원의 단골집
+74 싸목싸목 해파랑 전라남도 순천시 풍덕동 258-1 061-742-3939 한정식 3만5천원 순천시가 지역 대표 음식점 1호로 선정한 식당. 지역 농산물만 사용한다
+75 대한식당 전라남도 광양시 광양읍 읍내리 251-4 061-763-0095 불고기 1만5천원 광양불고기 하면 떠오르는 집. 40년 전통을 자랑한다
+76 경도풍경 횟집 전라남도 여수시 경호동 575 061-666-7766 갯장어 샤브샤브(4인) 7만원 갯장어 손질하는 칼솜씨 덕분에 tv에도 출연했던 조성열씨가 주방에 있다
+77 물항식당 제주도 제주시 노형동 917-7 064-753-2731 갈치국 1만원, 갈치조림 4만원, 고등어조림 2만원 신제주에 있는 전통맛집. 제주공항에서 가깝다
+78 동복리해녀촌 제주도 제주시 구좌읍 동복리 1638-1 064-783-5438 회국수 7천원, 성게국수 7천원 동네 주민만 아는 집이었는데 지금은 전국에서 손님이 모여든다
+79 춘미향식당 제주도 서귀포시 안덕면 사계리 2820-4 064-794-5558 정식 6천원 제주올레 10코스에 있는 맛집. 생선구이부터 자투리 돼지고기구이까지 반찬이 야무지다
+80 진미명가 제주도 서귀포시 안덕면 사계리 2072 064-794-3639 다금바리회 제주산 23만원 제주 특산 다금바리 하면 이 집이다. 명인 강찬건 대표가 운영한다
+81 남경미락 제주도 서귀포시 안덕면 사계리 2032-3 064-794-0055 다금바리회(1kg) 22만원 빌 클린턴 전 미국 대통령, 반기문 유엔 사무총장도 다녀간 고급 횟집
+82 쉬는 팡 가든 제주도 서귀포시 상예동 1765-1 064-738-5833 흑돼지 오겹살(200g) 1만7천원 제주산 흑돼지 오겹살로 이름난 집. 고기가 떨어지면 문을 닫는다
+83 제주신라호텔 더 파크뷰 제주도 서귀포시 색달동 3039-3 064-735-5334 조식 4만3천원 아침만 먹으러 제주신라호텔을 찾아 오는 사람도 많다
+84 강정해녀의 집 제주도 서귀포시 강정동 4964 064-739-0772 겡이죽(2인) 1만8천원 작은 게를 으깨서 만든 제주 특산 겡이죽을 먹을 수 있다
+85 돌아온 천지연식당 제주도 서귀포시 서귀동 315-13 064-762-7073 벵에돔(2인) 8만원 제주올레 사무국이 특별한 날 회식하는 집
+86 삼보식당 제주도 서귀포시 서귀동 319-8 064-762-3620 해물뚝배기 1만3천원 28년 전통의 식당. 건더기 풍성하고 국물 맛은 진하고. 해물뚝배기가 특별하다
+87 네거리식당 제주도 서귀포시 서귀동 320-9 064-762-5513 갈치국 1만원 갈치국이 비리지 않다는 걸 알려준 갈치 요리 전문점
+88 나목도식당 제주도 서귀포시 가시리 1877-6 064-787-1202 돼지갈빗살(2인) 2만원 사진작가 김영갑이 생전에 &#x27;제주도에서 가장 맛있는 고기집&#x27;이라며 데리고 갔던 식당
+89 춘자 멸치국수 제주도 서귀포시 표선면 표선리 598-3 064-787-3124 멸치국수 3천원 올레꾼이 성지로 떠받드는 집. 제주올레 3코스 종점에 있다
+90 표선 어촌 식당 제주도 서귀포시 표선면 표선리 40-54 064-787-0175 옥돔지리 1만원, 물회 1만원 week&amp;amp;이 숨겨놨다가 이번에 공개하는 포구 식당. 관광객은 아직 잘 모른다
+91 농사꾼의 집 충청북도 제천시 명지동 173 043-647-4589 농사꾼자연밥상 1만5천원, 약정식 1만원 암 투병 중인 남편을 위해 내려온 주인 아주머니가 차리는 시골 밥상
+92 천리포횟집 충청남도 태안군 소원면 의향리 978-27 041-672-9170 아나고두루치기(2인) 4만원 천리포수목원 직원이 추천한 맛집.해송에 둘러싸여 있다
+93 원풍식당 충청남도 태안군 원북면 반계리 202 041-672-5057 박속밀국낙지탕 ㅆㅇㅎ 명물 박속밀국낙지탕을 잘한다. 국물 맛이 시원하면서도 얼큰하다
+94 토담집 충청남도 태안군 태안읍 남문리 468-6 041-674-4561 꽃게장 2만3천원 주말이면 서울에서 꽃게장 먹으러 온 손님이 줄을 선다
+95 삼해횟집 충청남도 서산시 읍내동 237-1 041-665-7878 밀국낙지탕(2인) 6만원 서산시청 건너편에 있는 낙지요리 전문점. 밀국낙지탕이 시원하다
+96 내당한우 충청남도 홍성군 홍성읍 오관리 393-2 041-632-0156 한우 특수부위(200g) 3만원 홍성 한우 중에서도 특수부위를 전문으로 취급한다
+97 신토불이 묵집 충청남도 041-337-5576 묵볶음 1만3천원 수덕사 가는 길에 있는 묵집 중에서 손님이 가장 많은 집
+98 해주모텔 산촌식당 충청북도 보은군 속리산면 사내리 280-1 043-543-3661 산채정식 1만5천원 1960년부터 속리산 등산객의 밥과 잠을 책임지고 있다함.
+친구님들 여행가실 때 참고하세요~^.*">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2016-07-27</span>
+              <span class="cat c-fun">개업</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881424" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>한우를</b>
+            <span class="meta">· 공지작성: 김태기 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 상주 한우를 확인 <span class='chip chip-place'>📍 어지면 문을 닫는다 83 제주신라호텔</span></div>
+          <div class="ev-body">[전국 맛집 100선]<br>번호/식당/ 주소 /전화/ 주메뉴 /소개<br>1 봉포활어회센터 16호 석이네 강원도 고성군 토성면 봉포리 1-5 033-633-1699 모둠회(2인) 5만원 봉포항 어민들이 운영하는 회 센터. 강릉에서도 먹으로 온다<br>2 88생선구이 강원도 속초시 중앙동 468-55 033-633-8892 생선모둠구이정식 1만2천원 속초 전통의 생선구이집. 온갖 종류의 생선구이를 맛볼 수 ...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2016" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2016-06-08 그대로 강신만 자녀/가족 결혼 목화예식장  206차 6월 가평 운악산 937.5m
+♣ 소요시간 및 거리 : 약 8 km / 5시간   
+♣ 산행일시 : 2016년 6월 12일(둘째 일요일) 
+♣ 산행코스 : 매표소-눈썹바위-미륵바위-운악산-정상-절고개-현등사-무우폭포-백년폭포-매표소
+♣ 출발시간 : 
+상인 지하철 본부        (06시05분)                                                                                                                                목화예식장 건너         (06시10분)      
+광장 롯데시네마 앞    (06시25분)                              연지무도장                  (06시30분)                                성서하나로마트 정문  (06시40분)               
+@평소 대비 30분 당겨졌습니다.
+    회비 ￦5,000원 인상입니다.
+    꼭 숙지하시길 바랍니다.
+            ----시 간 엄 수 ----   
+♣ 비상연락망     
+회     장 : 김 동 환 010-9374-7436                         
+산 대 장 : 최 인 환 010-3803-4417                           구조대장 : 김석진 010-3813-9363                           남자총무 : 백승우 010-2808-9381                             여자총무 : 송인주 010-3006-7079                       
+♣ 차      량 : 차후 추가 공지함 
+♠준 비 물 : 아침제공, 하산주제공, 중식,  물, 간식,                           여벌의 옷, 장갑 등등..
+♠♠필  독:  1. 본 산악회는친목을 도모하는 비영리 단체입니다. 산행중에 발생할 수 있는 모든 상황에 있어 민형사상 책임을 지지 않습니다. 각별히 안전사고에 주의하여 주시기를  당부 드립니다. 
+2.부득이한 경우 산행지는 변경될수 있습니다. 
+&amp;lt;산행지 소개&amp;gt;
+운악산은 명지산과 청계산에서 시작된 조종천을 끼고 있고, 곳곳에 기암괴봉이 솟아 산세가 훌륭해 많은 사람들이 줄지어 찾는다.
+운악산은 이름그대로 뾰쪽한 기암괴석의 봉우리가 구름을 뚫고 솟아 그 모습이 서기를 품은 한떨기 향기로운 꽃과 같아 이름하였다.
+유적지로는 궁예성터, 궁궐터, 만경대, 신선대, 병풍바위, 미륵바위, 코끼리바위, 눈썹바위 등이 있고, 만경대를 중심으로 산세가 험하여 기암절벽으로 산을 이루고 있어 그 경치가 절경이며, 구름이 산을 감돌아 신비감마저 느끼게 한다.
+현등사는 천년에 가까운 고찰로 규모는 작지만 불심은 대단한 곳이라 한다.
+그래서 운악산의 이름이 현등산으로 불리기도 하고 몇몇 지도에는 현등산으로 표기되어 있기도 하다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2016-06-08</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881293" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>그대로</b>
+            <span class="meta">· 공지작성: 강신만 · 댓글 9</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 이름그대로 확인 <span class='chip chip-place'>📍 목화예식장</span></div>
+          <div class="ev-body">206차 6월 가평 운악산 937.5m<br>♣ 소요시간 및 거리 : 약 8 km / 5시간   <br>♣ 산행일시 : 2016년 6월 12일(둘째 일요일) <br>♣ 산행코스 : 매표소-눈썹바위-미륵바위-운악산-정상-절고개-현등사-무우폭포-백년폭포-매표소<br>♣ 출발시간 : <br>상인 지하철 본부        (06시05분)                                                  ...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2016" data-cat="부고/장례" data-money="0" data-conf="0" data-txt="2016-05-23 우성식 (작성자 기준 · 원글확인) 우성식 빙부상 영천영락원 장례식장  대구이사연합  김승철 빙부상 (김현실 부친)
+빈소:  영천영락원 장례식장 202호
+(경북 영천시 오미동 1183)
+장지: 영천 북안 명주
+발인: 2016. 5. 25. 09:00
+삼가고인의명복을빕니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2016-05-23</span>
+              <span class="cat c-fun">빙부상</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881262" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 18</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 영천영락원 장례식장</span></div>
+          <div class="ev-body">대구이사연합  김승철 빙부상 (김현실 부친)<br>빈소:  영천영락원 장례식장 202호<br>(경북 영천시 오미동 1183)<br>장지: 영천 북안 명주<br>발인: 2016. 5. 25. 09:00<br>삼가고인의명복을빕니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2016" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2016-05-02 강신만 (작성자 기준 · 원글확인) 강신만 자녀/가족 결혼 목화예식장  205차 5월 남원 봉화산 920m
+♣ 소요시간 및 거리 :  9 km  4시간 
+♣ 산행일시 : 2016년 5월 8일 (둘째 일요일)  
+♣ 산행코스 :  복성이재~매봉(철쭉군락지)
+       ~구상 저수지~성리마을                        
+♣ 출발시간 : 
+상인 지하철 본부        (06시35분)                              목화예식장 건너         (06시40분)      
+광장 롯데시네마 앞    (06시55분)                              연지무도장                  ( 7시00분)                                성서하나로마트 정문  ( 7시10분)      
+          ----시 간 엄 수 ----   
+♣ 비상연락망     
+회     장 : 김 동 환 010-9374-7436                         
+산 대 장 : 최 인 환 010-3803-4417                           구조대장 : 김석진 010-3813-9363                           남자총무 : 백승우 010-2808-9381                             여자총무 : 송인주 010-3006-7079                       
+♣ 차      량 : 세븐투어(대구 70 바 5240)
+                       김종훈 010-9289-0025
+♠준 비 물 : 아침제공, 하산주제공, 중식,  물, 간식,                           여벌의 옷, 장갑 등등..
+♠♠필  독:  1. 본 산악회는친목을 도모하는 비영리 단체입니다. 산행중에 발생할 수 있는 모든 상황에 있어 민형사상 책임을 지지 않습니다. 각별히 안전사고에 주의하여 주시기를  당부 드립니다. 
+2.부득이한 경우 산행지는 변경될수 있습니다. 
+♣ 산행지 소개 : 
+◇ 5월중순이면 철쭉으로 불타오르는 봉화산 !
+전북 남원시와 장수군，경남 함양군의 경계에 솟은 봉화산(해발９２０ｍ)은 철쭉이 곱기로 이름난 산이다．
+흥부마을과 아막산성이 있어 볼거리와 현장학습을 함께 할 수 있는 곳이기도 하다．산사면과 암릉 곳곳에 철쭉이 
+드넓게 군락을 이뤄 온종일 철쭉 향기에 취하며 걷는 봉화산 철쭉길은 ５월 중순에 만개한다．
+봉화산 철쭉은 지리산 바래봉에비해 규모는 작지만 색상이 붉고 선명하며,화려한날 좋은날 멀리서 보면 마치 
+산 전체가 활활 타오르는것 처럼 빨갛게 보인다.
+더군다나 나무의 키가 훨신 커서 철쭉터널을 이루어 사람도 가리어 보이지 않을 정도이다.
+-----------모든사항은 여총무에게 문의 바랍니다--------
+같이 하실분 연락요">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2016-05-02</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881217" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>강신만 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 강신만 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 목화예식장</span></div>
+          <div class="ev-body">205차 5월 남원 봉화산 920m<br>♣ 소요시간 및 거리 :  9 km  4시간 <br>♣ 산행일시 : 2016년 5월 8일 (둘째 일요일)  <br>♣ 산행코스 :  복성이재~매봉(철쭉군락지)<br>       ~구상 저수지~성리마을                        <br>♣ 출발시간 : <br>상인 지하철 본부        (06시35분)                              목화예식장 건너...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2016" data-cat="칠순/돌/개업" data-money="0" data-conf="1" data-txt="2016-02-19 김지태 우성식 개업   통일이사연합회 재무국장 김지태회원
+전국이사화물 이전개업식 내일입니다
+회원분들은 모두참석바라며 내일4시까지
+월성동에서 뵙겠습니다.
+2월20일 토요일 오후4시
+주소:대구 달서구 월곡로99길41
+구주소:달서구 월성동1806번지">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2016-02-19</span>
+              <span class="cat c-cel">개업</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881066" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>김지태</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 4</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;통일이사연합회 재무국장 김지태회원
+전국이사화물 &#x27;) </div>
+          <div class="ev-body">통일이사연합회 재무국장 김지태회원<br>전국이사화물 이전개업식 내일입니다<br>회원분들은 모두참석바라며 내일4시까지<br>월성동에서 뵙겠습니다.<br>2월20일 토요일 오후4시<br>주소:대구 달서구 월곡로99길41<br>구주소:달서구 월성동1806번지</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2016" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2016-01-25 1605 1605 장녀/딸 결혼   추운 날씨에도 불구하고 저희 딸아이의 결혼식에 참석해 주신데  대해 감사인사드립니다.
+앞으로 건강하고 행복한  가정 이룰수  있도록 열심히 보살피겠습니다...
+최휘식.박종순 드림">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2016-01-25</span>
+              <span class="cat c-wed">장녀/딸 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268881014" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>1605</b>
+            <span class="meta">· 공지작성: 1605 · 댓글 3</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본인(1인칭) 직접 알림·감사글 </div>
+          <div class="ev-body">추운 날씨에도 불구하고 저희 딸아이의 결혼식에 참석해 주신데  대해 감사인사드립니다.<br>앞으로 건강하고 행복한  가정 이룰수  있도록 열심히 보살피겠습니다...<br>최휘식.박종순 드림</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="칠순/돌/개업" data-money="0" data-conf="1" data-txt="2015-11-18 우성식 우성식 개업   내일 개업식입니다
+맛있는 음식 많이 준비했사오니
+많이오셔서 맛있게드시고
+축하해주시기 바랍니다 감사합니다.
+대천보관창고.  
+대천동279번지
+하나로무빙 신강우
+ok대덕이사 우성식">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-11-18</span>
+              <span class="cat c-cel">개업</span>
+              <span class='chip chip-merge'>관련글 2건 병합</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880878" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 4</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본인(1인칭) 직접 알림·감사글 </div>
+          <div class="ev-body">내일 개업식입니다<br>맛있는 음식 많이 준비했사오니<br>많이오셔서 맛있게드시고<br>축하해주시기 바랍니다 감사합니다.<br>대천보관창고.  <br>대천동279번지<br>하나로무빙 신강우<br>OK대덕이사 우성식</div>
+          <div class="ev-extra"><a class='btn-link sub' href='https://band.us/band/3724018/post/1268880879' target='_blank'>연관글(2015-11-19)</a></div>
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="칠순/돌/개업" data-money="0" data-conf="0" data-txt="2015-11-16 우성식 (작성자 기준 · 원글확인) 우성식 개업   11월 19일  목요일 오후3시
+대천동279번지.  대천보관창고
+좋은일이 있어 이렇게 글올립니다
+이번주 목요일 오후3시 부터
+대천보관창고 개업식을 하고져 합니다
+번창할수있도록 많은 참석바랍니다.
+하나로무빙 신강우   ok대덕 우성식   올림.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-11-16</span>
+              <span class="cat c-cel">개업</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880873" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 6</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">11월 19일  목요일 오후3시<br>대천동279번지.  대천보관창고<br>좋은일이 있어 이렇게 글올립니다<br>이번주 목요일 오후3시 부터<br>대천보관창고 개업식을 하고져 합니다<br>번창할수있도록 많은 참석바랍니다.<br>하나로무빙 신강우   ok대덕 우성식   올림.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="부고/장례" data-money="0" data-conf="0" data-txt="2015-11-10 조상래 (작성자 기준 · 원글확인) 조상래 부고/조문   삼가 아뢰옵니다.                            지난번 아버님 상을 당하였을때 회원여러분께서 굳은 날씨에 먼길 마다않고 조문하시고 위로의 말씀을 해주셔서 감사한 마음 금할길 없사옵니다  황망한 가운데 우선 글 로서 인사를 대신하려 합니댜   회원여러분 고맙습니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-11-10</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880864" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>조상래 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 조상래 · 댓글 9</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">삼가 아뢰옵니다.                            지난번 아버님 상을 당하였을때 회원여러분께서 굳은 날씨에 먼길 마다않고 조문하시고 위로의 말씀을 해주셔서 감사한 마음 금할길 없사옵니다  황망한 가운데 우선 글 로서 인사를 대신하려 합니댜   회원여러분 고맙습니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2015-11-05 조상래 우성식 부고/조문 조상래회장 부친 장례식장  조상래회장 부친 장례식장에 같이 가실분들은
+내일 저녁6시까지 연합회로 오시기바랍니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-11-05</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880855" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>조상래</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;조상래회장 부친 장례식장에 같이 가실분들은
+내일&#x27;) <span class='chip chip-place'>📍 조상래회장 부친 장례식장</span></div>
+          <div class="ev-body">조상래회장 부친 장례식장에 같이 가실분들은<br>내일 저녁6시까지 연합회로 오시기바랍니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="부고/장례" data-money="0" data-conf="0" data-txt="2015-11-05 우성식 (작성자 기준 · 원글확인) 우성식 부고/조문 합천 고려병원 장례식장  -부 고-
+조 상 래 부친 별세
+2015년 11월 5일 새벽
+빈소. 합천 고려병원 장례식장
+발인. 11월7일 
+삼가고인의명복을빕니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-11-05</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880854" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 12</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 합천 고려병원 장례식장</span></div>
+          <div class="ev-body">-부 고-<br>조 상 래 부친 별세<br>2015년 11월 5일 새벽<br>빈소. 합천 고려병원 장례식장<br>발인. 11월7일 <br>삼가고인의명복을빕니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="칠순/돌/개업" data-money="0" data-conf="0" data-txt="2015-10-25 김태기 (작성자 기준 · 원글확인) 김태기 돌잔치   수고많으세요가을 날시에회원분들  건강하고 일드도많이만미하고 단풍도구경하시면서 건강생각 하세요 오는 돌잔치 가시는분 연합에서출발하시는분 몇시에출발예정 인지문짜부탁해요">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-10-25</span>
+              <span class="cat c-cel">돌잔치</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880836" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>김태기 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 김태기 · 댓글 7</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">수고많으세요가을 날시에회원분들  건강하고 일드도많이만미하고 단풍도구경하시면서 건강생각 하세요 오는 돌잔치 가시는분 연합에서출발하시는분 몇시에출발예정 인지문짜부탁해요</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="칠순/돌/개업" data-money="0" data-conf="1" data-txt="2015-10-20 홍승한 김지태 돌잔치   하늘익스프래스 홍승한님 돌잔치를 하게되어
+소식을 전합니다. 회원님들 시간되시면 많이 참석해주시면 감사하겠습니다">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-10-20</span>
+              <span class="cat c-cel">돌잔치</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880827" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>홍승한</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;하늘익스프래스 홍승한님 돌잔치를 하게되어
+소식을&#x27;) </div>
+          <div class="ev-body">하늘익스프래스 홍승한님 돌잔치를 하게되어<br>소식을 전합니다. 회원님들 시간되시면 많이 참석해주시면 감사하겠습니다</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2015-10-04 조광래 조상래 자녀/가족 결혼 조광래 사장님 예식장  회원님~~오늘  날씨가참좋네요   조광래회원 자녀 결혼식후 식사는 상인동에서  우리회원들만  모여서 맛난것  먹기로했습니다  식권은 받지마시고  식후 아래장소로  오시면  고맙겠습니다  식장에참석못한  회원님도  늦더라도 오시면됩니다       ~상인동620ㅡ5번지  원할머니보쌈~많은참석바랍니다">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-10-04</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              <span class='chip chip-merge'>관련글 2건 병합</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880801" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>조광래</b>
+            <span class="meta">· 공지작성: 조상래 · 댓글 3</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (조광래회원 자녀) <span class='chip chip-place'>📍 조광래 사장님 예식장</span></div>
+          <div class="ev-body">회원님~~오늘  날씨가참좋네요   조광래회원 자녀 결혼식후 식사는 상인동에서  우리회원들만  모여서 맛난것  먹기로했습니다  식권은 받지마시고  식후 아래장소로  오시면  고맙겠습니다  식장에참석못한  회원님도  늦더라도 오시면됩니다       ~상인동620ㅡ5번지  원할머니보쌈~많은참석바랍니다</div>
+          <div class="ev-extra"><a class='btn-link sub' href='https://band.us/band/3724018/post/1268880804' target='_blank'>연관글(2015-10-04)</a></div>
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2015-09-03 강신만 (작성자 기준 · 원글확인) 강신만 자녀/가족 결혼 목화예식장  197차 9월 지리산 구룡폭포 ( 둘레길 1코스 )
+ 7월달에 우천으로 인해 거닐지 못했던  지리산 1코스를  다시 한번더
+ 찾아가볼까합니다~~ 많은 참석 부탁드립니다~~
+♣ 소요시간 및 거리 :  11 km  4시간
+♣ 산행일시 : 2015년 9월 13일 (둘째 일요일) 
+♣ 산행코스 :  내송마을 - 개미정지 - 솔정지 - 구룡치 - 삼거리(갈림길) 
+                   - 구룡폭포 - 비폭동 - 유선대 - 영포교 - 육모정
+♣ 출발시간 : 승차시간 : 상인 지하철 본부     (06시35분), 
+                                  목화예식장 건너     (06시40분), 
+                                광장 롯데시네마 앞      (06시55), 
+                                        연지무도장        (7시00분), 
+                              성서하나로마트 정문    (7시10분). 
+                                     --시 간 엄 수 --
+♣ 비상연락망       회      장 : 배철환 010-3542-2574 
+                         산 대 장  : 최미영 010-3546-5570 
+                        구조대장  : 백승우 010-2808-9381 
+                        남자총무  : 서윤홍 010-5490-2474 
+                        여자총무  : 김정화 010-8853-5846
+♣ 차      량 :  일석관광 대구 78바 2212  금색차량  박 영수  010 - 3825 - 7303
+♠준 비 물 : 아침제공, 하산주제공, 중식,  물, 간식, 여벌의 옷,장갑 등등...
+♠♠필  독:  1.본 산악회는친목을 도모하는 비영리 단체입니다. 
+                  산행중에 발생할 수 있는 모든 상황에 있어 민형사상 책임을 지지 않습니다. 
+                 각별히 안전사고에 주의하여 주시기를 당부 드립니다. 
+               2.부득이한 경우 산행지는 변경될수 있습니다. 
+ ♣ 산행지 소개 : 
+ 구룡계곡은 계곡 전체가 마치 하나의 통바위처럼 연결돼 있다. 
+ 이 계곡 안에 수많은 폭포와 담과 소가 절경을 이룬다. 
+ 통바위 같이 하나로 연결된 모습과 그 위로 흐르는 구룡계곡의 
+ 아홉절경은 아름다움의 극치를 보여준다. 아름다운 구룡구곡 뿐만 
+ 아니라 많은 절경을 감상할 수 있는 구룡계곡 길은 험한 길은 데크와
+ 다리가 잘 놓여 있어 그리 힘들지 않게 다녀올 수 있다 
+같이 가실분 연락주세요">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-09-03</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880759" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>강신만 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 강신만 · 댓글 2</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 목화예식장</span></div>
+          <div class="ev-body">197차 9월 지리산 구룡폭포 ( 둘레길 1코스 )<br> 7월달에 우천으로 인해 거닐지 못했던  지리산 1코스를  다시 한번더<br> 찾아가볼까합니다~~ 많은 참석 부탁드립니다~~<br>♣ 소요시간 및 거리 :  11 km  4시간<br>♣ 산행일시 : 2015년 9월 13일 (둘째 일요일) <br>♣ 산행코스 :  내송마을 - 개미정지 - 솔정지 - 구룡치 - 삼거리(갈림길) <br>                   -...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2015-08-05 우성식 우성식 장남/아들 결혼 반도호텔  우리 모두 &quot;일본기업&quot; 인 롯데에 대해서 알아야합니다
+&quot;일본기업&quot; 인 롯데의 실체.
+바로알고, 동참합시다
+&quot;일본기업&quot; 인 롯데 신격호 회장은 경남 울주군에서 태어나 일본에서 사업에 성공 
+&quot;일본기업&quot; 인 롯데는 괴테의 소설 젊은 베르테르의 슬픔에 나오는 여주인공 샤롯데의 이름을 따온것이라네요
+일본인 아내와 결혼해 요즘 말많은 신동주, 신동빈을 낳았는데
+그 아내의 외삼촌은 다름아닌 윤봉길의사가 도시락폭탄을 던져 다리를 다치게 한 a급전범 출신으로 현재 야스쿠니 신사에 합사된 인물
+신격호회장은 창씨개명을 하여, 회사의 모든 서류에 일본인 이름으로 기재하고, 우리나라를 제외한 전세계에서 일본인 이름을 사용
+1965년 한일국교정상화때,엄청난 혜택을 받으며,1967년 자본금 3천만원으로 &quot;일본기업&quot; 인 롯데제과를 설립한 후,  
+한미음료, 삼강산업, 반도호텔을 인수해 &quot;일본기업&quot; 인 롯데칠성, &quot;일본기업&quot; 인 롯데삼강, &quot;일본기업&quot; 인 롯데호텔을 만들고 사세를 확장.
+현재 매출규모는 한국에서 83조, 일본에서는 6조 정도로, 한국규모가 엄청나게 큼에도 불구하고, 국내 &quot;일본기업&quot; 인 롯데그룹의 모기업인
+&quot;일본기업&quot;인 롯데호텔의 지분99%를 일본롯데홀딩스가 소유하고 있음 
+큰 아들 신동주는 일본에서만 자라 한국말을 전혀 못하지만(최근 국내방송사와의 인터뷰에도 일본어만 사용) 아내는 재미교포 출신 한국인과 
+결혼함..그러나 신동주의 아들은 다시 일본인과 결혼함 
+둘째 아들 신동빈은 90년대부터 한국에서 생활하면서 한국어 의사소통은 할수 있으나, 중요한 회의는 일본어로 하고, &quot;일본기업&quot; 인 롯데가문 전체가 가족
+모임에서는 일본식 이름에 일본어로 대화한다고 함, 신동빈은 일본인과 결혼함. 결혼식때 일본전통 혼례식으로 5시간에 걸쳐 진행되었으며 
+일본 극우파의 우두머리였던 나카소네야스히로 총리를 포함하여 전현직 일본총리3명이 참석함.
+신격호와 신동주,신동빈은 창씨개명으로 전세계적으로 일본인이름으로 불려지지만 한국국적을 가지고 있는데 이는 한국에서의
+엄청난 매출을 유지하려는 상술임 
+결국, &quot;일본기업&quot; 인 롯데는 창씨개명을 한 회장, a급전범 출신의 어머니를 둔, 일본어 이름에 일본말만 할줄아는 일본기업임.
+한일국교정상화를 이용해 엄청난 혜택을 받아 급성장하였고, 지금도 매출은 우리나라에서 더 많지만 일본롯데홀딩스가 99%를 지배하고 있음.
+소치올림픽때도 한국선수 전 피겨선수김연아 대신 일본선수 아사다마오만을 후원하고 전폭적인 지지와 지원함
+롯데와 롯데 일가는 한국기업, 한국사람들이 아니라 일본기업, 일본사람들입니다
+&quot;일본기업&quot; 인 롯데를 제대로 압시다...윤봉길의사가 한탄합니다.
+정말 다시한번 영화 암살이
+생각납니다.
+여러분도 영화 &quot;암살&quot; 을 꼭 보세요
+일본기업 &amp;gt; 롯데백화점. 롯데수퍼, 롯데마트..등등 이용 하지말고 &quot;일본기업&quot;의 롯데제품을 불매 운동합시다...~~!!
+절대로 &quot;일본기업&quot; 의 롯데 관련된 건물에 가지말고 이용도 하지말며 &quot;일본기업&quot; 인 롯데의 모든 제품을 사지도 마세요
+👉 대부분은 아시겠지만 혹시나 모르는분들은
+     위해 올립니다
+    우리나라 무개념의 주부들이 &quot;일본기업&quot; 인 롯데마트입점의 대박행진에
+    동참하여 이들의 배가 더풍선이 된것같습니다
+ 길어도 꼭 읽어주시길....!!
+주위의 모든 지인분들에게 한 분도 빠짐없이 많이 퍼트러주세요
+부탁드립니다
+오늘도 즐거운 하루가 되세요
+감사합니다">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-08-05</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880711" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본인(1인칭) 직접 알림·감사글 <span class='chip chip-place'>📍 반도호텔</span></div>
+          <div class="ev-body">우리 모두 &quot;일본기업&quot; 인 롯데에 대해서 알아야합니다<br>&quot;일본기업&quot; 인 롯데의 실체.<br>바로알고, 동참합시다<br>&quot;일본기업&quot; 인 롯데 신격호 회장은 경남 울주군에서 태어나 일본에서 사업에 성공 <br>&quot;일본기업&quot; 인 롯데는 괴테의 소설 젊은 베르테르의 슬픔에 나오는 여주인공 샤롯데의 이름을 따온것이라네요<br>일본인 아내와 결혼해 요즘 말많은 신동주, 신동빈을 낳았는데<br>그 아내의 외삼촌은 다름아닌 윤봉길의사가...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="칠순/돌/개업" data-money="0" data-conf="0" data-txt="2015-07-17 우성식 (작성자 기준 · 원글확인) 우성식 칠순/팔순   &quot;밥그릇 속의 머리카락&quot;
+그들 부부는 칠순 노모가 차려주는 
+저녁상을 받습니다.
+부부가 맞벌이를 시작하면서 
+집안 살림은 통째로
+눈 침침하고 허리 굽은 
+칠순 노모의 차지가 돼버린 것입니다.
+여느 날과 마찬가지로, 
+그날도 부부는 노모가 차린 저녁상을 받았습니다.
+한참 식사를 하고 있는데 
+노모가 불쑥 말을 꺼냈습니다.
+&quot;나 돋보기 하나 사야 할 것 같은데.....&quot;
+생전 당신 입으로 뭘 사달라고 한 적이 없는데다
+신문 한 장 볼 일 없는 까막눈인 어머니가 
+돋보기를 사달라니 웬일인가 싶었지만, 
+아들은 별다른 말없이
+다음으로 미루고 말았습니다.
+그리고 다음날 저녁, 
+먼저 퇴근한 아내가
+막 현관에 들어서는 남편에게 다가가 
+호들갑을 떨었습니다.
+&quot;여보, 아무래도 어머님이 늦바람 나셨나봐, 
+어제는 안경을 사내라고 하시더니, 
+좀 전엔 생전 안 하던 염색을 하셨지 뭐야?&quot;
+아내의 너스레에 아들은 볼멘소리를 던졌습니다.
+&quot;다 늙어서 왜 안 하던 일을 하고 그러신대?&quot; 
+우연히 아들 내외의 대화를 들은 노모는
+멋쩍어하며 부엌으로 갔습니다.
+노모는 언제 장만했는지 
+돋보기를 끼고 쌀을 씻으셨습니다.
+며느리는 그런 노모의 모습이 신기하기도 하고,
+정말 남자친구가 생겼나 싶어 눈치를 살폈습니다.
+식탁 앞에 아들 내외가 앉자 
+어머니가 먼저 침묵을 깼습니다.
+&quot;안경은 인자 됐다.
+엊그제 너희 아들 밥그릇에 
+흰머리가 하나 들어갔나 보더라.
+애가 어찌나 화를 내던지......
+이제 안경도 끼고 머리도 염색을 했으니까 
+그럴 일 없겠지.&quot; 
+아들은 그제야 어머니가 왜 돋보기를 사달라고 하셨는지,
+왜 하얗게 센머리를 염색하셨는지 깨달았습니다.
+아무 말 못 하고 고개를 숙인 아들의 눈에 
+그렁그렁 눈물이 맺혔습니다.
+먹고 살기 힘들다고 어머니께서 자식을 위해 
+무언가 해주기만 바랐을 뿐, 
+어머니의 머리가 그새 온통 백발이 된 것도 
+아들은 모르고 있었습니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-07-17</span>
+              <span class="cat c-cel">칠순/팔순</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880656" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">&quot;밥그릇 속의 머리카락&quot;<br>그들 부부는 칠순 노모가 차려주는 <br>저녁상을 받습니다.<br>부부가 맞벌이를 시작하면서 <br>집안 살림은 통째로<br>눈 침침하고 허리 굽은 <br>칠순 노모의 차지가 돼버린 것입니다.<br>여느 날과 마찬가지로, <br>그날도 부부는 노모가 차린 저녁상을 받았습니다.<br>한참 식사를 하고 있는데 <br>노모가 불쑥 말을 꺼냈습니다.<br>&quot;나 돋보기 하나 사야 할 것 같은데.....&quot;<br>생전 당신 입으로 뭘 사...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2015-07-15 김지태 (작성자 기준 · 원글확인) 김지태 장남/아들 결혼   (농구)자존심 손상죄 
+요사이 새로 제정된 형법에서 ‘자존심 손상죄’ 란게 있다는 데요? 
+그 종류와 형량이 아래와 같습니다~ 
+*하루 벌어 먹고 사는 사람에게 골프 안 치냐고 묻는 죄 ;  
+징역 1년. 
+* 왜 더 좋은 아파트에 살지 않느냐고 묻는 죄 : 
+징역 3년. 
+* 자녀들이 모두 서울대에 갔느냐고 묻는 죄 :  
+징역 5년. 
+* 자녀를 해외 유학 왜 안 보냈냐고 묻는 죄 : 
+징역 7년 
+* 아들 딸이  언제 결혼 하느냐고 묻는 죄 :  
+징역 10년. 
+* 손자, 손녀 얻었느냐고 묻는 죄; 
+징역 15년 
+* 자식 취직했느냐고 묻는 죄: &#x27;무기징역&#x27; 
+끝으로 
+* 작달막한 키에 쪼골 쪼골, 펑퍼짐한 50~60대 마누라 보고 &quot;몸매 죽인다&quot; 하고 아부하는 죄: 
+요거는 ‘극형’                                                                             
+여러분~ 각별히 주의하십시오.~ㅋㅋ 
+♡ ♡ ♡ ♡ ♡ ♡  
+(해)귀한 가르침들 
+(딸기) 버릴 줄 모르면 죽는다(서산대사) 
+http://m.cafe.daum.net/yooin32/uzmb/402?q=%eb%b2%84%eb%a6%b4+%ec%a4%84+%eb%aa%a8%eb%a5%b4%eb%a9%b4+%ec%a3%bd&amp;amp;sns=kakaotalk 
+(딸기) 여보게 부처를 찿는가(법정스님) 
+http://m.blog.naver.com/postview.nhn?blogid=yamako05&amp;amp;logno=70166059412 
+(딸기) 네 운명은 네 손 안에(성철스님) 
+http://m.blog.naver.com/postview.nhn?blogid=yamako05&amp;amp;logno=70166274980 
+좋은 하루 되세요~~!!!ㅣ">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-07-15</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880650" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>김지태 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">(농구)자존심 손상죄 <br>요사이 새로 제정된 형법에서 ‘자존심 손상죄’ 란게 있다는 데요? <br>그 종류와 형량이 아래와 같습니다~ <br>*하루 벌어 먹고 사는 사람에게 골프 안 치냐고 묻는 죄 ;  <br>징역 1년. <br>* 왜 더 좋은 아파트에 살지 않느냐고 묻는 죄 : <br>징역 3년. <br>* 자녀들이 모두 서울대에 갔느냐고 묻는 죄 :  <br>징역 5년. <br>* 자녀를 해외 유학 왜 안 보냈냐고 묻는 죄 : <br>...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2015-07-03 변양희 (작성자 기준 · 원글확인) 변양희 결혼/혼사   ★바람둥이남자와 약속지킨 하느님
+한 총각이 하느님께 기도했다.
+저 예쁜 여자와 결혼하게 해주시면 절대 바람피우지 않겠습니다
+만일 바람을 피운다면 저를 죽이셔도 좋습니다.
+살다보니 바람을 피웠다.
+그래도 죽지않자 몇번 더 바람을 피웠는데...
+3년이 흐른 어느날 배를 타게 되었는데, 
+풍랑이 일자 옛날에 한 약속이 떠올랐다.
+무서웠지만 나 혼자도 아니고 
+백여명이나 함께 배를 탔으니
+설마 나 하나 죽이려고 배를 가라앉히진 않겠지하고 생각하는 순간 
+하느님께서 말씀하셨다.
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+&#x27;너 같은 놈 백여명 모으느라 3년을 애먹다~ ㅋㅋㅍㅎㅎ~ ^^">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-07-03</span>
+              <span class="cat c-wed">결혼/혼사</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880624" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>변양희 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 변양희 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">★바람둥이남자와 약속지킨 하느님<br>한 총각이 하느님께 기도했다.<br>저 예쁜 여자와 결혼하게 해주시면 절대 바람피우지 않겠습니다<br>만일 바람을 피운다면 저를 죽이셔도 좋습니다.<br>살다보니 바람을 피웠다.<br>그래도 죽지않자 몇번 더 바람을 피웠는데...<br>3년이 흐른 어느날 배를 타게 되었는데, <br>풍랑이 일자 옛날에 한 약속이 떠올랐다.<br>무서웠지만 나 혼자도 아니고 <br>백여명이나 함께 배를 탔으니<br>설마 나 ...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2015-05-29 우성식 (작성자 기준 · 원글확인) 우성식 장남/아들 결혼   내일 전 회원이었던 김명수 장남 김상엽 결혼식이 있습니다. 회원분들 많은 참석바랍니다.
+일자.5월30일
+장소.오월의정원(시내 구.밀리오레)
+시간.내일오후1시">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-05-29</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1268880536" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">내일 전 회원이었던 김명수 장남 김상엽 결혼식이 있습니다. 회원분들 많은 참석바랍니다.<br>일자.5월30일<br>장소.오월의정원(시내 구.밀리오레)<br>시간.내일오후1시</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="중병/입원" data-money="0" data-conf="1" data-txt="2015-05-17 이광락 우성식 중병/입원 이광락 전사무장 진천동 보강병원  이광락 전사무장 진천동 보강병원616호 무릅수술로
+입원해있습니다 시간되시는 회원분들은 병문안부탁드립니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-05-17</span>
+              <span class="cat c-med">중병/입원</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1267757712" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>이광락</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;이광락 전사무장 진천동 보강병원616호 무릅수술&#x27;) <span class='chip chip-place'>📍 이광락 전사무장 진천동 보강병원</span></div>
+          <div class="ev-body">이광락 전사무장 진천동 보강병원616호 무릅수술로<br>입원해있습니다 시간되시는 회원분들은 병문안부탁드립니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2015-05-08 김태기 (작성자 기준 · 원글확인) 김태기 장남/아들 결혼   제목: 5월9일(토)오후2시장소m스타 
+5월9일(토)오후2시장소m스타 하우스1층박수원장남 박상엽군과 백성희의결혼식을  하오니 참석해 주셔서  자리를  빛내주시면 감사하겠습니다   박수원 올림">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-05-08</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1263265013" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>김태기 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 김태기 · 댓글 2</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">제목: 5월9일(토)오후2시장소m스타 <br>5월9일(토)오후2시장소m스타 하우스1층박수원장남 박상엽군과 백성희의결혼식을  하오니 참석해 주셔서  자리를  빛내주시면 감사하겠습니다   박수원 올림</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="중병/입원" data-money="0" data-conf="1" data-txt="2015-04-15 허대식 우성식 중병/입원 빙하우스 허대식 소장님 월배 보강병원  무빙하우스 허대식 소장님 월배 보강병원514호에
+갈비뼈 골절로 입원해 계십니다
+오늘 회장단에서 먼저 병문안왔습니다
+회원분들도 시간 내셔서 병문안 부탁드립니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-04-15</span>
+              <span class="cat c-med">중병/입원</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1252774323" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>허대식</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 7</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;무빙하우스 허대식 소장님 월배 보강병원514호에&#x27;) <span class='chip chip-place'>📍 빙하우스 허대식 소장님 월배 보강병원</span></div>
+          <div class="ev-body">무빙하우스 허대식 소장님 월배 보강병원514호에<br>갈비뼈 골절로 입원해 계십니다<br>오늘 회장단에서 먼저 병문안왔습니다<br>회원분들도 시간 내셔서 병문안 부탁드립니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="부고/장례" data-money="0" data-conf="0" data-txt="2015-03-27 김지태 (작성자 기준 · 원글확인) 김지태 부고/조문 영대병원  대덕익스프래스 대표:우성식
+ 어제밤 교통사고로 우성식씨 (처남) 사망 소식을 전해 
+드립니다.
+    *영대병원 *
+*장례식장 202호
+*29일 발인 상주.우성식
+저두 이런 글을 올려본적이 없어
+말 전하기가 조심이가네요
+많은 위로 부탁드립니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-03-27</span>
+              <span class="cat c-fun">부고/조문</span>
+              <span class='chip chip-merge'>관련글 2건 병합</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1243321280" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>김지태 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 8</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 영대병원</span></div>
+          <div class="ev-body">대덕익스프래스 대표:우성식<br> 어제밤 교통사고로 우성식씨 (처남) 사망 소식을 전해 <br>드립니다.<br>    *영대병원 *<br>*장례식장 202호<br>*29일 발인 상주.우성식<br>저두 이런 글을 올려본적이 없어<br>말 전하기가 조심이가네요<br>많은 위로 부탁드립니다.</div>
+          <div class="ev-extra"><a class='btn-link sub' href='https://band.us/band/3724018/post/1243740111' target='_blank'>연관글(2015-03-27)</a></div>
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2015-03-24 김지태 (작성자 기준 · 원글확인) 김지태 자녀/가족 결혼 알리알스웨딩  ※대구광역시이사화물운송주선사업협회
+출범식 및 제1기 정기총회 개최안내※
+1.일시: 2015년 3월 24일
+2.장소: 알리알스웨딩 2층 디종홀
+대구광역시 달서구 와룡로 190
+(감삼동 141-5번지) 053) 553-1234
+대구광역시이사화물운송주선사업협회
+전화: 053)581-7676
+010-6724-7676">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-03-24</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1241788137" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>김지태 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 김지태 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 알리알스웨딩</span></div>
+          <div class="ev-body">※대구광역시이사화물운송주선사업협회<br>출범식 및 제1기 정기총회 개최안내※<br>1.일시: 2015년 3월 24일<br>2.장소: 알리알스웨딩 2층 디종홀<br>대구광역시 달서구 와룡로 190<br>(감삼동 141-5번지) 053) 553-1234<br>대구광역시이사화물운송주선사업협회<br>전화: 053)581-7676<br>010-6724-7676</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2015-03-23 우성식 (작성자 기준 · 원글확인) 우성식 자녀/가족 결혼 알리알스웨딩  ※대구광역시이사화물운송주선사업협회
+출범식 및 제1기 정기총회 개최안내※
+1.일시: 2015년 3월 24일
+2.장소: 알리알스웨딩 2층 디종홀
+대구광역시 달서구 와룡로 190
+(감삼동 141-5번지) 053) 553-1234
+대구광역시이사화물운송주선사업협회
+전화: 053)581-7676
+010-6724-7676">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-03-23</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1241411170" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 6</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 알리알스웨딩</span></div>
+          <div class="ev-body">※대구광역시이사화물운송주선사업협회<br>출범식 및 제1기 정기총회 개최안내※<br>1.일시: 2015년 3월 24일<br>2.장소: 알리알스웨딩 2층 디종홀<br>대구광역시 달서구 와룡로 190<br>(감삼동 141-5번지) 053) 553-1234<br>대구광역시이사화물운송주선사업협회<br>전화: 053)581-7676<br>010-6724-7676</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2015" data-cat="중병/입원" data-money="0" data-conf="0" data-txt="2015-03-13 삼성트랜스 (작성자 기준 · 원글확인) 삼성트랜스 중병/입원   &amp;lt;퍼옴&amp;gt;
+요즘 나이불문하고~ 
+임플란트 많이 하시잔아욤~ 
+여기서 임플란트는 이빨이고~ 
+이빨보험 안드신분들은~ 
+보험금에 대해 전혀 신경 안쓰실겁니당~ 
+그런데 임플란트 하실때 잇몸이약해서~ 
+뼈이식을 해서 거기다 임플란트를 심잔아욤~ 
+뼈이식이 치주골 이식 이라하는데~ 
+일종의 수술이랍니당~ 
+치주골이식을 했다면~ 
+수술을받으신 겁니당~ 
+수술을 받았으니 보험금 신청을 하셔야져~ 
+글쳐?? 
+연금보험이나 종신보험~ 
+또는 수술하면 보험금주는 보험~ 
+한두개는 다 가지고 계시잔아욤~ 
+글쳐?? 
+지금 바로 설계사나 해당보험에 전화하세욤~ 
+임플란트하면서 치주골 이식했는데~ 
+보험금 안나오냐고 문의해 보세욤~ 
+아마 백에서 이백만원정도 나올겁니당~ 
+치과가서 치주골 이식 증명서떼서~ 
+제출하면 됩니당~ 
+아시는분들도 계시겠지만~ 
+모르고 지나치신분들이 대부분 일것같아~ 
+이렇게 글 올려봅니당~ 
+보험금타면 꼭 탓다고 제게알려주세욤~ 
+왜냐구욤?? 
+술한잔 사야지욤~ 
+ㅋㅋ~ 
+그리구~ 
+주변에 임플란트 하신분들께~ 
+꼭알려주셔서 씹은 쐬두라도 한잔~ 
+아셨져?? 
+흐흐~^^">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2015-03-13</span>
+              <span class="cat c-med">중병/입원</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1236790720" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>삼성트랜스 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">&amp;lt;퍼옴&amp;gt;<br>요즘 나이불문하고~ <br>임플란트 많이 하시잔아욤~ <br>여기서 임플란트는 이빨이고~ <br>이빨보험 안드신분들은~ <br>보험금에 대해 전혀 신경 안쓰실겁니당~ <br>그런데 임플란트 하실때 잇몸이약해서~ <br>뼈이식을 해서 거기다 임플란트를 심잔아욤~ <br>뼈이식이 치주골 이식 이라하는데~ <br>일종의 수술이랍니당~ <br>치주골이식을 했다면~ <br>수술을받으신 겁니당~ <br>수술을 받았으니 보험금 신청을 하셔야져...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2014" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2014-12-06 변양희 (작성자 기준 · 원글확인) 변양희 장남/아들 결혼   ☆인생은 착각의 연속☆
+&amp;lt; 남자들 &amp;gt;
+못 생긴 여자는 꼬시기 쉬운 줄 안다.
+&amp;lt; 여자들 &amp;gt;
+남자들이 같은 방향으로 걷게 되면 관심 있어 따라 오는 줄 안다.
+&amp;lt; 꼬마들 &amp;gt;
+울고 떼쓰면 다 되는 줄 안다.
+&amp;lt; 엄마들 &amp;gt;
+자식이 공부만 잘 하면 다 되는 줄 안다.
+자기 애는 머리는 좋은데 열심히 안 해서 공부 못 하는 줄 안다.
+&amp;lt; 대학생들 &amp;gt;
+철 다 든 줄 안다. 대학만 졸업하면 앞날이 확 필 줄 안다.
+&amp;lt; 부모 &amp;gt;
+자식들이 나이 들면 효도할 줄 안다.
+&amp;lt; 육군 병장 &amp;gt;
+지가 세상에서 제일 높은 줄 안다.
+&amp;lt; 아가씨들 &amp;gt;
+지들은 절대 아줌마가 안 될 줄 안다.
+&amp;lt; 아줌마 &amp;gt;
+화장하면 다른 사람 눈에 예뻐 보이는 줄 안다. 
+&amp;lt; 연애하는 남녀 &amp;gt;
+결혼만 하면 깨가 쏟아질 줄 안다.
+&amp;lt; 시어머니 &amp;gt;
+아들이 결혼하고도 부인보다 자기를 먼저 챙길 줄 안다.
+&amp;lt; 장인 장모 &amp;gt;
+사위들은 처가집 재산에 관심 없는 줄 안다.
+&amp;lt; 회사 사장 &amp;gt;
+종업원들은 쪼으면 다 잘 열심히 일하는 줄 안다.
+&amp;lt; 골퍼 &amp;gt;
+멀리간 받고, 긴 퍼팅도 ok 받고, 첫 홀 자동 보기로 적은 스코아가
+자기 진짜 실력인 줄 안다.
+&amp;lt; 아내 &amp;gt;
+자기 남편은 젊고 예쁜 여자에 관심 없는 줄 안다.
+남편이 회사에서 적당히 해도 안 짤리고 진급 되는 줄 안다.
+&amp;lt; 남편 &amp;gt;
+살림하는 여자들은 집에서 노는 줄 안다.
+돈 버느라 고생하는 남편이 불쌍해서 아침상에 반찬 좀 신경 써주면
+지난 밤에 밤일 잘해서 신경 쓴 줄 안다.
+&amp;lt; 이 글을 읽는 사람들 &amp;gt;
+자기는 안 그런 줄 안다.
+자기만 고상하고 품위 있는 줄 안다..
+- 배달된 편지에서 ㅎ.. -
+ㅡ멀미약 퀴즈
+※멀미약 - 귀미테 
+※피임약 - 저미테
+※변비약 - 더미테
+※무좀약 - 맨미테
+ㅡ여자가 본 4져란?
+※키 작은 남자는? 루져
+※못 생긴 남자는? 후져
+※돈 없는 남자는? 꺼져
+※셋 다 없는 남자는? 뒤져
+연합회 안모이나요~~^.~">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2014-12-06</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1195394205" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>변양희 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 변양희 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">☆인생은 착각의 연속☆<br>&amp;lt; 남자들 &amp;gt;<br>못 생긴 여자는 꼬시기 쉬운 줄 안다.<br>&amp;lt; 여자들 &amp;gt;<br>남자들이 같은 방향으로 걷게 되면 관심 있어 따라 오는 줄 안다.<br>&amp;lt; 꼬마들 &amp;gt;<br>울고 떼쓰면 다 되는 줄 안다.<br>&amp;lt; 엄마들 &amp;gt;<br>자식이 공부만 잘 하면 다 되는 줄 안다.<br>자기 애는 머리는 좋은데 열심히 안 해서 공부 못 하는 줄 안다.<br>&amp;lt; 대학생들 &amp;gt...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2014" data-cat="중병/입원" data-money="0" data-conf="0" data-txt="2014-11-22 삼성트랜스 (작성자 기준 · 원글확인) 삼성트랜스 중병/입원   이남욱고문님 
+병문안중
+당분간 훌라선수 한명 잃었네요">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2014-11-22</span>
+              <span class="cat c-med">중병/입원</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1190612609" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>삼성트랜스 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 3</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">이남욱고문님 <br>병문안중<br>당분간 훌라선수 한명 잃었네요</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2014" data-cat="중병/입원" data-money="0" data-conf="1" data-txt="2014-11-21 이남욱 우성식 중병/입원 다행이 수술은잘되었으나 당분간 병원  ☆통일이사연합공지
+오늘ok24이남욱
+고문님께서 사다리차 와이어바리시도중
+왼쪽 손가락이 골절되는사고가생겼습니다 다행이 수술은잘되었으나 당분간 병원에 입원을하셔야한다고하오니 회원분들은
+시간되시는데로 병문안부탁드립니다
+본리동보광병원508호입니다
+다들안전사고에 조심하시길바랍니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2014-11-21</span>
+              <span class="cat c-med">중병/입원</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1190331265" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>이남욱</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 7</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 호칭 명시 (이남욱
+고문님께서) <span class='chip chip-place'>📍 다행이 수술은잘되었으나 당분간 병원</span></div>
+          <div class="ev-body">☆통일이사연합공지<br>오늘ok24이남욱<br>고문님께서 사다리차 와이어바리시도중<br>왼쪽 손가락이 골절되는사고가생겼습니다 다행이 수술은잘되었으나 당분간 병원에 입원을하셔야한다고하오니 회원분들은<br>시간되시는데로 병문안부탁드립니다<br>본리동보광병원508호입니다<br>다들안전사고에 조심하시길바랍니다.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2014" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2014-11-09 변양희 (작성자 기준 · 원글확인) 변양희 장남/아들 결혼   (농구)자존심 손상죄  
+요사이 새로 제정된 형법에서 ‘자존심 손상죄’ 란게 있다는 데요?  
+그 종류와 형량이 아래와 같습니다~  
+*하루 벌어 먹고 사는 사람에게 골프 안 치냐고 묻는 죄 ;  
+징역 1년.  
+* 왜 더 좋은 아파트에 살지 않느냐고 묻는 죄 :  
+징역 3년.  
+* 자녀들이 모두 서울대에 갔느냐고 묻는 죄 :  
+징역 5년.  
+* 자녀를 해외 유학 왜 안 보냈냐고 묻는 죄 :  
+징역 7년  
+* 아들 딸이 언제 결혼 하느냐고 묻는 죄 :  
+징역 10년.  
+* 손자, 손녀 얻었느냐고 묻는 죄;  
+징역 15년  
+* 자식 취직했느냐고 묻는 죄: &#x27;무기징역&#x27;  
+끝으로  
+* 작달막한 키에 쪼골 쪼골, 펑퍼짐한 50~60대 마누라 보고 &quot;몸매 죽인다&quot; 하고 아부하는 죄:  
+요거는 ‘극형’  
+여러분~ 각별히 주의하십시오.~ㅋㅋ  
+♡ ♡ ♡ ♡ ♡ ♡  
+(해)귀한 가르침들  
+(딸기) 버릴 줄 모르면 죽는다(서산대사)  
+http://m.cafe.daum.net/yooin32/uzmb/402?q=%eb%b2%84%eb%a6%b4+%ec%a4%84+%eb%aa%a8%eb%a5%b4%eb%a9%b4+%ec%a3%bd&amp;amp;sns=kakaotalk  
+(딸기) 여보게 부처를 찿는가(법정스님)  
+http://m.blog.naver.com/postview.nhn?blogid=yamako05&amp;amp;logno=70166059412  
+(딸기) 네 운명은 네 손 안에(성철스님)  
+http://m.blog.naver.com/postview.nhn?blogid=yamako05&amp;amp;logno=70166274980  
+좋은 하루 되세요~~!!!ㅣ">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2014-11-09</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1186186549" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>변양희 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 변양희 · 댓글 0</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">(농구)자존심 손상죄  <br>요사이 새로 제정된 형법에서 ‘자존심 손상죄’ 란게 있다는 데요?  <br>그 종류와 형량이 아래와 같습니다~  <br>*하루 벌어 먹고 사는 사람에게 골프 안 치냐고 묻는 죄 ;  <br>징역 1년.  <br>* 왜 더 좋은 아파트에 살지 않느냐고 묻는 죄 :  <br>징역 3년.  <br>* 자녀들이 모두 서울대에 갔느냐고 묻는 죄 :  <br>징역 5년.  <br>* 자녀를 해외 유학 왜 안 보냈냐고 묻...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2014" data-cat="부고/장례" data-money="1" data-conf="0" data-txt="2014-10-13 삼성트랜스 (작성자 기준 · 원글확인) 삼성트랜스 부고/조문  부의금, 축의금 [ 부고에 쓰는 말 ]  
+관행적으로 썼지만 틀린 표현 참고하시길....  
+고인의 명복 즉 돌아가신분의 명복을 빌때 사용하는 말이  
+&quot;삼가 고인의 명복을 빕니다&quot; 입니다.  
+즉 돌아가신다는 것은 세상을 마감한다는 뜻입니다.  
+명복이란 말은 저세상에서 받는 복이란 뜻입니다. 즉 삼가 고인의 명복을 빈다는 것은 겸손하고 조심하는 마음으로 옛사람에게 다가올 저세상에서 복을 받으세요 라는 뜻입니다.  
+그러므로 육신은 죽었지만 영혼은 아직 진행형으로 저세상으로 가야한다고 믿는 마음에서 마침표를 찍지 않습니다.  
+마침표란 마친다는 뜻이잖아요?  
+그러나 명복을 빈다는 의미는 저세상을 염두에 둔 말이기에 아직 진행형으로 더좋은 곳으로 가기를 염원하는 마음에서 끝을 상징하는 마침표를 사용하지 않습니다.  
+&quot;삼가고인의명복을빕니다&quot; 할때 띄어 쓰기 안됩니다.  
+원래 명복을 빌어줄때는 &quot;고인의명복을빕니다&quot;가 올바른 표현입니다.  
+앞에 삼가를 붙일려면 누구의 명복을 비는지 앞에 이름을 써야 합니다.  
+예를들면....  
+고인의명복을빕니다(o)  
+삼가고인의명복을빕니다(x)  
+홍길동삼가고인의명복을빕니다(o)  
+띄어쓰기하면 안되고 뒤에 마침표를 붙이시면 안됩니다.  
+점을 붙이면 그 가족까지 전부 죽어라 라는 뜻이 되지요.  
+참고로  
+* 부의금 봉투는 접는것이 아니라고 하네요.  
+노잣돈으로 사용하시라고......  
+* 축의금 봉투는 접는것이 예의 입니다.  
+복 나가지 말라고..  
+다른밴드에서 퍼온 글인데 참고하시면 좋겠네요 ^^">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2014-10-13</span>
+              <span class="cat c-fun">부고/조문</span>
+              <span class='chip chip-money'>💰 부의금, 축의금</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1177744812" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>삼성트랜스 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 3</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">[ 부고에 쓰는 말 ]  <br>관행적으로 썼지만 틀린 표현 참고하시길....  <br>고인의 명복 즉 돌아가신분의 명복을 빌때 사용하는 말이  <br>&quot;삼가 고인의 명복을 빕니다&quot; 입니다.  <br>즉 돌아가신다는 것은 세상을 마감한다는 뜻입니다.  <br>명복이란 말은 저세상에서 받는 복이란 뜻입니다. 즉 삼가 고인의 명복을 빈다는 것은 겸손하고 조심하는 마음으로 옛사람에게 다가올 저세상에서 복을 받으세요 라는 뜻...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2014" data-cat="칠순/돌/개업" data-money="0" data-conf="0" data-txt="2014-08-31 최진호 (작성자 기준 · 원글확인) 최진호 돌잔치   오늘  돌잔치  힘들게  와주셔서  감사하고 고맙습니다">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2014-08-31</span>
+              <span class="cat c-cel">돌잔치</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1165220349" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>최진호 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 최진호 · 댓글 2</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">오늘  돌잔치  힘들게  와주셔서  감사하고 고맙습니다</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2014" data-cat="칠순/돌/개업" data-money="0" data-conf="0" data-txt="2014-08-30 우성식 (작성자 기준 · 원글확인) 우성식 돌잔치   오늘 돌잔치가실분 연합회에 6시까지
+오시면 회장님이랑 부회징님 차같이타고
+가시면됩니다 참고하시어 개인적으로 오실분은 알아서오시고 같이가실분은 연합회로오세요.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2014-08-30</span>
+              <span class="cat c-cel">돌잔치</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1165053089" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>우성식 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">오늘 돌잔치가실분 연합회에 6시까지<br>오시면 회장님이랑 부회징님 차같이타고<br>가시면됩니다 참고하시어 개인적으로 오실분은 알아서오시고 같이가실분은 연합회로오세요.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2014" data-cat="칠순/돌/개업" data-money="0" data-conf="1" data-txt="2014-08-27 최진호 우성식 돌잔치   ☆통일이사연합공지
+8월30일 저녁7시
+최진호(백마익스프레스)
+ 딸 최수연 돌잔치를 합니다 
+많은참석바랍니다.
+감삼동521번지
+이마트3층 제니스뷔페">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2014-08-27</span>
+              <span class="cat c-cel">돌잔치</span>
+              <span class='chip chip-merge'>관련글 2건 병합</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/1164251366" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>최진호</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 6</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;이사연합공지
+8월30일 저녁7시
+최진호(백마익스&#x27;) </div>
+          <div class="ev-body">☆통일이사연합공지<br>8월30일 저녁7시<br>최진호(백마익스프레스)<br> 딸 최수연 돌잔치를 합니다 <br>많은참석바랍니다.<br>감삼동521번지<br>이마트3층 제니스뷔페</div>
+          <div class="ev-extra"><a class='btn-link sub' href='https://band.us/band/3724018/post/1165019771' target='_blank'>연관글(2014-08-30)</a></div>
+        </div>
+        <div class="ev-card" data-yr="2014" data-cat="부고/장례" data-money="0" data-conf="0" data-txt="2014-06-29 김태기 (작성자 기준 · 원글확인) 김태기 부고/조문   회원님들 7월30일까지실적이대신 는회원들은사대부고 이전천오백 부과세포함실적이대는회원들은 입찰에참가하도록하세요">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2014-06-29</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/306620465" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>김태기 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 김태기 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">회원님들 7월30일까지실적이대신 는회원들은사대부고 이전천오백 부과세포함실적이대는회원들은 입찰에참가하도록하세요</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2014" data-cat="결혼/혼사" data-money="1" data-conf="0" data-txt="2014-02-26 변양희 (작성자 기준 · 원글확인) 변양희 장남/아들 결혼  축의금 ✨ 좋은 글이라 올려요^^
+ 
+축의금과 친구
+ 
+축의금이란 무엇인가?
+자기의 위세인가!
+마음의 우정인가!
+마지못한 인사치레인가.!
+내 아들 결혼식 때 친구가 축의금으로 백만원을 했다.
+그때는 친구가 퍽도 고마워 콧등이 시려오는걸 겨우 감정을 눌렀다.
+친구에게 항상 감사한 마음으로 살았다.
+얼마전 친구로부터 아들 결혼 청첩장을 받았다.
+웬지 기쁜 마음보다 걱정이 앞섰다.
+살기에도 빠듯한 삶이기에 어떻게 축의금을 챙길까하는 걱정이 앞섰다.
+마누라와 상의를 한결과 빚을 내서라도 백만원의 축의금을 하기로 했다.
+축의금이란 축하로 주는 돈이기 이전에 상부 상조 한다는 뜻이란다.
+빚을 낸 돈으로 결혼식장에 갔다.
+친구는 와줘서 고맙다고 거듭 말했다.
+바쁜 틈에도 안부까지 물어줬다.
+아내와 나는 돈을 빌려서라도 빚을
+갚게 된것이 참 잘했다고 생각했다.
+그런데 며칠 후 집으로 등기우편이 배달 되었고 발신인이 며칠 전의 친구에게서 온 것이라
+웬 인삿장을 등기로 보냈나 뜯어 봤더니 눈익은 친구의 글이었다.
+이 사람아!
+내가 자네 형편 다 아는데 무슨 축의금을?
+축의금이 뭐냐고?
+우정 맺힌 나무람이었다.
+자네 살림 어려운것 아는데 이게 무슨짓인가?
+자네 우정을 돈으로 사려고 했느냐는 나무람이--
+그리고 구십구만원의 수표를 보내왔다.
+이 사람아 나는 자네 친구야 
+어려운 자네 형편에 백만원이 무슨 소리냐?
+만원이면 족하네.
+여기 구십구만원 보내니 그리 알게.
+이 돈을 안 받는다면 자네를 친구로 생각지 않겠네.
+그리고 아들 결혼식에 참석해줘서 고맙다는 말과 틈이 나면 포장마차에서 소주 한잔 하자는  말을 겯 들어습니다.
+( 눈물이 앞을 가립니다 )
+이런 친구가 얼마나 있을까요ᆢᆢ
+눈시울이 뜨거워집니다ᆢ
+친구가 최고야..^^
+(크크)(반함)(최고)
+내가 당신에게 행복이길
+- http://m.cafe.daum.net/j-j/3yzw/1003?listuri=%2fj-j%2f3yzw%3fboardtype%3d">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2014-02-26</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              <span class='chip chip-money'>💰 축의금</span>
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/254170855" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>변양희 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 변양희 · 댓글 3</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">✨ 좋은 글이라 올려요^^<br> <br>축의금과 친구<br> <br>축의금이란 무엇인가?<br>자기의 위세인가!<br>마음의 우정인가!<br>마지못한 인사치레인가.!<br>내 아들 결혼식 때 친구가 축의금으로 백만원을 했다.<br>그때는 친구가 퍽도 고마워 콧등이 시려오는걸 겨우 감정을 눌렀다.<br>친구에게 항상 감사한 마음으로 살았다.<br>얼마전 친구로부터 아들 결혼 청첩장을 받았다.<br>웬지 기쁜 마음보다 걱정이 앞섰다.<br>살기에도 빠듯한 삶이기...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2013" data-cat="부고/장례" data-money="0" data-conf="1" data-txt="2013-12-17 정용호 신강우 부고/조문   개회선언을 위해 단상에 자리하신 키작은 회장님 ㅋㅋ 수고많이 하셨구요...축사하시느라 진땀 빼신 류이현 이사장님 욕봤고요^~^ 흥겨운 분위기 연출하느라 슈고하신 진동 진동 ㅋ 외삼촌 부고 중에도 이자리를 끝까지 지켜준 동글이 애먹었고^~신혼인 하늘이 보기좋았다....그리고 항상 우리회 발전을 위해  항상 열심히 노력해 주는 사무국장 든든혀ㅋ(소정이 넘 귀엽고 예쁜데 낮을 가려 ㅋ) 그리고 대단한넘 준범이 ㅋㅋ그놈참 대성할 놈이야 ㅋㅋ아부지 닮았나 ㅋ 마지막으로 한명도 빠짐없이 참석해 주신 회원여러분 즐거웠습니다 돌어오는 새로운 년에게도 정성을 다하여 반겨 주이시다.......한국익스 정용호님 어려운 걸음 해 주심에 감사드리며 빠른 쾌유를 진심으로 빌겠습니다.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2013-12-17</span>
+              <span class="cat c-fun">부고/조문</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/229253725" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>정용호</b>
+            <span class="meta">· 공지작성: 신강우 · 댓글 2</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;겨 주이시다.......한국익스 정용호님 어려운&#x27;) </div>
+          <div class="ev-body">개회선언을 위해 단상에 자리하신 키작은 회장님 ㅋㅋ 수고많이 하셨구요...축사하시느라 진땀 빼신 류이현 이사장님 욕봤고요^~^ 흥겨운 분위기 연출하느라 슈고하신 진동 진동 ㅋ 외삼촌 부고 중에도 이자리를 끝까지 지켜준 동글이 애먹었고^~신혼인 하늘이 보기좋았다....그리고 항상 우리회 발전을 위해  항상 열심히 노력해 주는 사무국장 든든혀ㅋ(소정이 넘 귀엽고 예쁜데 낮을 가려 ㅋ) 그리고 대...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2013" data-cat="결혼/혼사" data-money="0" data-conf="1" data-txt="2013-12-07 홍승한 우성식 자녀/가족 결혼   {공지}ㅡ홍승한(하늘익스프레스)회원 장가 갑니다. 
+내일(일) 11시30분 프라임캐슬
+(구.웨딩캐슬)4층ㅡ달서구죽전동279-1번지
+모두모두 참석하시어 자리를 빛내주십시요.">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2013-12-07</span>
+              <span class="cat c-wed">자녀/가족 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/225797163" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>홍승한</b>
+            <span class="meta">· 공지작성: 우성식 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 실명+문맥 일치 (&#x27;{공지}ㅡ홍승한(하늘익스프레스)회원 장가 갑니다&#x27;) </div>
+          <div class="ev-body">{공지}ㅡ홍승한(하늘익스프레스)회원 장가 갑니다. <br>내일(일) 11시30분 프라임캐슬<br>(구.웨딩캐슬)4층ㅡ달서구죽전동279-1번지<br>모두모두 참석하시어 자리를 빛내주십시요.</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2013" data-cat="부고/장례" data-money="0" data-conf="0" data-txt="2013-10-04 삼성트랜스 (작성자 기준 · 원글확인) 삼성트랜스 부친상   &amp;lt;휴대폰 깨진 액정&amp;gt;
+★우리가 몰랐던 사실★
+보통  액정이 깨지면 서비스가서 액정수리후 기종에 맞는 수리비지불후
+그냥 나오죠?
+그런데 여기서 우리가 놓치고 간게 있더군요.
+인터넷에 깨진액정 매입 아니면 파손액정 매입 이렇게 한번 검색해보세요 
+주욱 읽다보면 아마도 여럿 속상해 하실분 나올겁니다.
+어제 20년지기 친구 부친상에 갔다가 문상온 친구가 자기 노트2휴대폰 액정이 깨져서 수리를 할려고 인터넷에 수리비용 검색하다가 놀라운 정보를 알게되어 아주 싼값에 수리를 했다는 군요. 
+내용인즉슨 
+1.서비스센터가서 액정수리를 받는다.
+2.액정수리비(노트2의 경우 13만정도) 지불후 수리했던 기사에게 가서 깨진 액정을 돌려받는다(안줄려고 하는 기사도 있는데 영수증 들이밀고 액정값에 공임비까지 지출했으니 깨진 액정소유권은 사용자에 있다고 하면 돌려준답니다. 안되면 윗분 부르면 됩니다)
+3.깨진 액정을 돌려받은후 인터넷에 파손액정매입 검색하시면 매입업체가
+주르룩 나옵니다. 전화해서 상담하면 기종에 따라 책정해논 금액을 줍니다
+업체에 따라 조금씩 차이가 있으니 한군데만 공략하지 마시고 두어군데 이상 알아보시고 파세요.
+파는거 어렵지 않습니다.
+금액정해지면  가까운 편의점이나 우체국가셔서 매입업체주소로 택배보내시면 됩니다. 
+그것도 착불로^^ 
+참고로 제 친구 노트2 깨진 액정 8만원에 사주더랍니다
+저도 액정 여러번 바꿔 봤는데 이 얘길 듣고 배가 마니 아팠습니다 ㅜㅜ
+안되는 폰도 있으니 매입업체에 문의해보시길 바랍니다.
+갤럭시 시리즈는 다 매입이 되는것 같습니다  보통 깨졌을당시 화면 작동에 이상이 없으면 3만원에서 6만원까지 준다네요.
+갤4는 8만 노트2도 8만원준답니다
+서비스센터에서  리퍼액정(불량이었던 또는 중고액정을 재생한 것)으로도 4~5만원에 수리도 가능하다는데
+서비스를 중단했다는 말도 있으니
+문의후 수리하시면 되겠네요
+이거 좋은 정보 맞죠?  ㅎㅎ
+아까운 수리비용 조금이라도 아껴봅시다^^
+출처 신성진님 카스">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2013-10-04</span>
+              <span class="cat c-fun">부친상</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/206514839" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>삼성트랜스 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 1</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 </div>
+          <div class="ev-body">&amp;lt;휴대폰 깨진 액정&amp;gt;<br>★우리가 몰랐던 사실★<br>보통  액정이 깨지면 서비스가서 액정수리후 기종에 맞는 수리비지불후<br>그냥 나오죠?<br>그런데 여기서 우리가 놓치고 간게 있더군요.<br>인터넷에 깨진액정 매입 아니면 파손액정 매입 이렇게 한번 검색해보세요 <br>주욱 읽다보면 아마도 여럿 속상해 하실분 나올겁니다.<br>어제 20년지기 친구 부친상에 갔다가 문상온 친구가 자기 노트2휴대폰 액정이 깨져서 수...</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2013" data-cat="중병/입원" data-money="0" data-conf="1" data-txt="2013-08-31 한국익스프레스 한국익스프레스 중병/입원 파티마에서 퇴원했습니다 곧 재활병원  안녕 하세요  잠시 감사말씀 드리고져 이렇게 왔습니다 바쁘신대도 불구하고 병문안 와주심에  깊이 감사드립니다 1차적으로 파티마에서 퇴원했습니다 곧 재활병원으로 갈 예정에 있습니다 회원님들 염려덕분에 빨리 쾌차할것 같습니다  그럼 좋은오후시간 되세요 김채희드림">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2013-08-31</span>
+              <span class="cat c-med">중병/입원</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/197810204" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>한국익스프레스</b>
+            <span class="meta">· 공지작성: 한국익스프레스 · 댓글 11</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본인(1인칭) 직접 알림·감사글 <span class='chip chip-place'>📍 파티마에서 퇴원했습니다 곧 재활병원</span></div>
+          <div class="ev-body">안녕 하세요  잠시 감사말씀 드리고져 이렇게 왔습니다 바쁘신대도 불구하고 병문안 와주심에  깊이 감사드립니다 1차적으로 파티마에서 퇴원했습니다 곧 재활병원으로 갈 예정에 있습니다 회원님들 염려덕분에 빨리 쾌차할것 같습니다  그럼 좋은오후시간 되세요 김채희드림</div>
+          
+        </div>
+        <div class="ev-card" data-yr="2013" data-cat="결혼/혼사" data-money="0" data-conf="0" data-txt="2013-06-28 삼성트랜스 (작성자 기준 · 원글확인) 삼성트랜스 장남/아들 결혼 파라다이스웨딩  내일 
+우리 회원으로 계셨던 그랜드해운항공 이성무씨  장남(동건) 결혼식이 있어 알려드립니다.
+일시:2013년 6월 29일(토요일) 12시30분 
+장소:파라다이스웨딩 3층 
+t.053-552-0500(대구 달서구 본동 687)">
+          <div class="ev-top">
+            <div>
+              <span class="dt">2013-06-28</span>
+              <span class="cat c-wed">장남/아들 결혼</span>
+              
+            </div>
+            <a class="btn-link" href="https://band.us/band/3724018/post/181461332" target="_blank">밴드 원글 보기 ↗</a>
+          </div>
+          <div class="ev-subj">
+            <span class="lbl">당사자</span> <b>삼성트랜스 (작성자 기준 · 원글확인)</b>
+            <span class="meta">· 공지작성: 삼성트랜스 · 댓글 4</span>
+          </div>
+          <div class="ev-reason">🔍 판별 근거: 본문 내 별도 당사자 실명 미기재 <span class='chip chip-place'>📍 파라다이스웨딩</span></div>
+          <div class="ev-body">내일 <br>우리 회원으로 계셨던 그랜드해운항공 이성무씨  장남(동건) 결혼식이 있어 알려드립니다.<br>일시:2013년 6월 29일(토요일) 12시30분 <br>장소:파라다이스웨딩 3층 <br>T.053-552-0500(대구 달서구 본동 687)</div>
+          
+        </div></div>
+</div>
+<script>
+function runF(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const y=document.getElementById('yr').value;
+  const c=document.getElementById('cat').value;
+  const o=document.getElementById('only').value;
+  let shown=0;
+  for(const el of document.querySelectorAll('.ev-card')){
+    const ok=(!y||el.dataset.yr===y)&&(!c||el.dataset.cat===c)&&(!o||(o==='conf'&&el.dataset.conf==='1')||(o==='money'&&el.dataset.money==='1'))&&(!q||el.dataset.txt.includes(q));
+    el.style.display=ok?'':'none';
+    if(ok) shown++;
+  }
+  document.getElementById('cntBar').textContent='표시 중: '+shown+'건';
+}
+</script>
+</body>
+</html>
